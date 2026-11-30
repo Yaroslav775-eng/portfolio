@@ -18,6 +18,7 @@
 - [Локальний сервіс ремонту](https://yaroslav775-eng.github.io/portfolio/cases/ua-repair-service-efficiency.html) — 850 дзвінків, CPA €12, анти-фрод
 
 ## Послуги
+- [Аудит, трекінг, ведення, автоматизація](https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html) — що входить, терміни, FAQ
 - Аудит Google Ads і структури акаунта
 - Архітектура Search / Shopping / PMax під пріоритезацію товарів і маржу
 - Merchant Center і товарні фіди

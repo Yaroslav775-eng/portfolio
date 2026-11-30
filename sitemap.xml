@@ -167,4 +167,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yaroslav775-eng.github.io/portfolio/solutions/services.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yaroslav775-eng.github.io/portfolio/solutions/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yaroslav775-eng.github.io/portfolio/solutions/services.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
