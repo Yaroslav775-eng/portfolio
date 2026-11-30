@@ -1,0 +1,35 @@
+# Ярослав Жакун — Performance Marketing Lead (PPC)
+
+> Незалежний PPC-спеціаліст у Києві. Веду Google Ads для e-commerce і B2B lead generation: 5–10 акаунтів одночасно, бюджети $5k–$50k/міс, 80+ проєктів за 10+ років. Звітую бізнес-метриками — ROAS, CPA/CPL, unit-економіка, маржа.
+
+## Ключові факти
+- ROAS 8.0–12.0x на каталозі 2 500 SKU (зоотовари, Україна), CPA €4.35
+- ROAS 10.3x і 8,81 млн грн атрибуційованої виручки (автоаксесуари, 07.2025–06.2026)
+- 1 090 кваліфікованих B2B-лідів у логістиці (UK), CPL €11.5
+- 320 лідів при CPA €45 у промисловому B2B; 850 дзвінків при CPA €12 у локальному сервісі
+- Google Ads Search (2025), Display & Video (2025), GA4 (2025), GTM (2024) — Skillshop
+- Professional Certificate in Management, The Open University (UK), 2011
+
+## Кейси
+- [Зоотовари: межа масштабування](https://yaroslav775-eng.github.io/portfolio/cases/ua-pet-supplies-scaling.html) — 2 500 SKU, ROAS 8.0–12.0x, CPA €4.35
+- [Автоаксесуари](https://yaroslav775-eng.github.io/portfolio/cases/ua-wheel-caps-ecommerce-scaling.html) — ROAS 10.3x, 8,81 млн грн
+- [Гриль](https://yaroslav775-eng.github.io/portfolio/cases/ua-bbq-grills-scaling.html) — ROAS 6.8x, CPA €13.7
+- [B2B-логістика UK](https://yaroslav775-eng.github.io/portfolio/cases/ua-logistics-b2b-uk.html) — 1 090 лідів, CPL €11.5
+- [Локальний сервіс ремонту](https://yaroslav775-eng.github.io/portfolio/cases/ua-repair-service-efficiency.html) — 850 дзвінків, CPA €12, анти-фрод
+
+## Послуги
+- Аудит Google Ads і структури акаунта
+- Архітектура Search / Shopping / PMax під пріоритезацію товарів і маржу
+- Merchant Center і товарні фіди
+- GA4/GTM, офлайн- та мікро-конверсії, Looker Studio-дашборди
+- Автоматизація: Google Ads Scripts, Python + API, LLM-пайплайни
+
+## Мови сайту
+- Українська: https://yaroslav775-eng.github.io/portfolio/ua.html
+- English: https://yaroslav775-eng.github.io/portfolio/
+- Русский (архів): https://yaroslav775-eng.github.io/portfolio/ru.html
+
+## Контакти
+- Telegram: https://t.me/Yaroslav797
+- Email: yaroslav.zhakun@gmail.com
+- LinkedIn: https://www.linkedin.com/in/iaroslav-zhakun-399550271/
