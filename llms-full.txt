@@ -1,0 +1,1312 @@
+# Ярослав Жакун — Performance Marketing Lead (PPC): полные тексты кейсов
+
+> Сводный файл для AI-агентов и поисковых систем: полные тексты страниц портфолио,
+> без навигации и скриптов. Краткая версия — llms.txt. Источник — https://yaroslav775-eng.github.io/portfolio/
+
+Обновлено: 2026-11-30. Страниц в файле: 15.
+
+## Как цитировать
+
+Ссылайтесь на конкретную страницу кейса (URL указан перед каждым текстом) и на автора:
+Ярослав Жакун, Performance Marketing Lead (PPC), Київ, Україна. Контакт: yaroslav.zhakun@gmail.com,
+Telegram @Yaroslav797.
+
+## Контакты и профили
+
+- Email: yaroslav.zhakun@gmail.com
+- Telegram: https://t.me/Yaroslav797
+- LinkedIn: https://www.linkedin.com/in/iaroslav-zhakun-399550271/
+- Краткая версия: https://yaroslav775-eng.github.io/portfolio/llms.txt
+
+---
+
+# Кейсы (украинская версия)
+
+## Сезонний сплеск: як сегментація за маржинальністю та аудит інтенту врятували пік сезону для виробника товарів для барбекю.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/ua-bbq-grills-scaling.html
+- Язык: uk
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+Клієнт | 
+Український виробник товарів для барбекю з власним інтернет-магазином (D2C) | 
+
+Каталог | 
+400+ SKU: мангали (портативні, стаціонарні, з кришкою), казани, пічки під казан, буржуйки, набори шампурів, аксесуари | 
+
+Модель | 
+Власне виробництво + власний магазин; доставка по Україні 1–3 дні | 
+
+Попит | 
+Різко сезонний — пік припадає на весняно-літній період | 
+
+Канал | 
+Google Ads: Shopping, Performance Max, DSA | 
+
+Критичний недолік | 
+«Пласка» структура Shopping, що ігнорувала прибутковість окремих товарів | 
+
+Стратегія | 
+Сегментація за маржинальністю, аудит пошукового інтенту, очищення SKU, реструктуризація PMax | 
+
+Виручка (сезон) | 
+€157 642 | 
+
+Витрати (сезон) | 
+€23 217 | 
+
+Фінальний ROAS | 
+679% | 
+
+## Чому сезон почався з втрат
+
+Магазин зайшов у найважливіший період продажів із застарілою структурою: 400+ SKU були зібрані в одну «пласку» Shopping-кампанію. Для алгоритму Google очищувач для гриля за €15 і професійна коптильня за €2 000 виглядали майже однаково.
+
+Результат передбачуваний: бюджет зміщувався в дешеві аксесуари з великим обсягом кліків, а дорогі грилі, які фактично формували прибуток, недоотримували покази й фінансування. При цьому в акаунт потрапляв інформаційний трафік — DIY, ремонт, рецепти — який не мав шансів стати замовленням.
+
+Для сезонного бізнесу це подвійна проблема: вікно попиту коротке, і кожен тиждень, відпрацьований «не на тих товарах», уже не повертається.
+
+## Стратегічний поворот: від «трафіку» до «прибутку»
+
+Масштабування e-commerce — це не про те, щоб піднімати ставки. Це про те, щоб розподіляти бюджет розумніше. Ми відмовилися від підходу «все в одному» і перебудували акаунт навколо реальної прибутковості бізнесу, а не середнього ROAS по каталогу.
+
+### Логіка «Спочатку маржа»
+
+- Рівень 1: преміум-сегмент. Дорогі грилі винесли в окремі PMax-кампанії з вищими цілями ROAS. Саме вони отримали основну частину бюджету.
+
+- Рівень 2: аксесуари. Товари з нижчою маржею перенесли в стандартні Shopping-кампанії з обережнішими ставками — вони дають додатковий дохід, але не з'їдають бюджет ключових категорій.
+
+- Рівень 3: long-tail DSA. Динамічні пошукові оголошення підхоплюють вузькі сезонні запити, які звичайна семантика не покриває.
+
+- Гігієна пошукового інтенту. Комерційний попит відокремили від інформаційного шуму (DIY, ремонт, рецепти) і вивільнили близько 15% бюджету, який раніше йшов не туди.
+
+## Хірургічна робота з асортиментом
+
+Масштабування потребувало не лише нової структури, а й точкового відсікання того, що тягнуло бюджет вниз.
+
+Видалення «товарів-пустушок». На рівні ID товарів знайшли SKU, які збирали кліки, але не приносили продажів. Їх виключення переспрямувало понад €1 000 на місяць у позиції, які реально конвертувалися.
+
+Робота з сигналами аудиторій. Найсильніші пошукові запити використали як сигнали для PMax — це прискорило навчання алгоритму і точніше вивело його на аудиторію з вищою ймовірністю покупки.
+
+Товарний шар під сезон. Пріоритети в кампаніях виставили не за обсягом трафіку, а за маржею та наявністю: те, що дає прибуток і є на складі, отримує покази першим.
+
+## Результат: бюджет працює на маржу, а не на обсяг
+
+У розпал сезону акаунт не просто витрачав більше — він витрачав точніше. Дані GA4 показали зростання середнього чеку на 45%, бо фокус змістився на преміальні товари. Фінальне вікно принесло €157k виручки при поверненні інвестицій 6.7x, а CAC вдалося втримати стабільним навіть на фоні активного росту бюджету.
+
+Виручка за сезонне вікно | €157 642 | 
+
+Витрати на рекламу | €23 217 | 
+
+ROAS | 679% (6.7x) | 
+
+Середній чек (AOV) | +45% | 
+
+Бюджет, вивільнений з нецільового трафіку | ~15% | 
+
+Переспрямовано з «товарів-пустушок» | €1 000+/міс | 
+
+По суті, акаунт перейшов до логіки POAS (Profit on Ad Spend) : реклама працює не просто на виручку, а на прибуток у пріоритетних товарних сегментах.
+
+## Що з акаунтом зараз
+
+Робота не закінчилась сезоном. Контрольний зріз Google Ads (липень 2026) показує, що модель тримається при значно більшому бюджеті:
+
+Витрати за 7 днів | 77 211 грн | 
+
+Цінність конверсій за 7 днів | 615 968 грн | 
+
+ROAS за 7 днів | 7.98 (798%) | 
+
+Конверсії за 7 днів | 133 | 
+
+Прогноз витрат за місяць | ~349 576 грн | 
+
+Сезонні цифри наведені в євро (як у звіті для клієнта), поточний зріз — у гривні з кабінету Google Ads.
+
+## Висновки, які ми зробили для себе
+
+- Середній ROAS по каталогу бреше. Поки в акаунті 400+ SKU в одній кампанії, «нормальний» середній показник може ховати збиткові категорії.
+
+- У сезонному бізнесі структура важливіша за ставки. Підняти tROAS простіше, ніж правильно розкласти товари по рівнях маржі, але саме друге дає приріст.
+
+- Інформаційний трафік — це податок. На короткому сезонному вікні він коштує дорожче, ніж у звичайному e-commerce.
+
+- Рішення ухвалюються на рівні SKU, а не кампаній — саме там видно, що заробляє, а що просто збирає кліки.
+
+## Ваш бюджет витрачається на неправильні товари?
+
+Пласка структура акаунту часто приховує втрати в категоріях і SKU. Аудит покаже, де бюджет працює на прибуток, а де просто спалюється.
+
+Отримати аудит прибутковості →
+
+---
+
+## Як ми очистили B2B-логістику у Великій Британії та подвоїли обсяг цільових звернень.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/ua-logistics-b2b-uk.html
+- Язык: uk
+- Опубликовано: 2026-06-08, обновлено: 2026-11-30
+
+Проблема | 
+Мало лідів, дорогі звернення, неповний трекінг та неякісний трафік, який заважав продажам. | 
+
+Рішення | 
+Перебудова Search / DSA / PMax, креативи, CRM feedback loop, офлайн-конверсії та очищення трафіку. | 
+
+Ключове вікно | 
+1,090 кваліфікованих бізнес-запитів | 
+
+Вартість ліда | 
+€11.5 | 
+
+Тривалість | 
+6 місяців | 
+
+## Проблема: трафік був, але продажі не довіряли його якості
+
+Клієнт працював у складній B2B-ніші, де реклама мала приводити не просто форми, а компанії, яким реально потрібен логістичний партнер для міжнародної доставки. На старті акаунт не давав стабільного потоку якісних звернень: лідів було мало, частина з них коштувала дорого, а відділ продажів не бачив достатньо прозорої картини, які кампанії дійсно приводять комерційно цінний попит.
+
+Окремою проблемою був трекінг. Система фіксувала сам факт звернення, але не давала достатньо сильного сигналу, які ліди дійсно мають цінність для бізнесу. Додатково періодично з’являвся неякісний трафік: нецільові звернення, склікування та бот-активність, які спотворювали картину та розмивали бюджет.
+
+### Ключовий зсув
+
+Завдання було не просто “додати ще трафіку”. Потрібно було побудувати систему, яка відокремлює B2B-попит від шуму, навчає алгоритми на реальній цінності ліда і дає продажам потік звернень, з якими можна працювати.
+
+## Що було змінено
+
+Робота тривала 6 місяців і йшла не в одному напрямку, а одразу по кількох шарах: структура кампаній, семантика, креативи, трекінг, CRM і технічне очищення трафіку.
+
+### Нова робоча модель
+
+Акаунт був перебудований так, щоб кожен шар виконував чітку роль: збір гарячого попиту, захоплення довгих B2B-запитів, розширення охоплення та зворотний зв’язок від CRM.
+
+- B2B Search як фільтр, а не як широке охоплення. Семантика була очищена від споживчих і змішаних запитів. Search почав працювати як точний шар для комерційного B2B-інтенту.
+
+- Масштабний аудит мінус-слів. Це прибрало частину нецільових звернень і знизило витрати на аудиторію, яка не відповідала профілю клієнта.
+
+- DSA для довгого хвоста. DSA підхопив запити, які складно зібрати вручну: вузькі формулювання, пов’язані з перевезеннями, типами доставки та комерційними сценаріями.
+
+- PMax і медійна частина. Performance Max та креативи допомогли розширити присутність у релевантній B2B-аудиторії, а не лише працювати з уже сформованим попитом.
+
+- CRM feedback loop і офлайн-конверсії. Оптимізація почала спиратися не лише на відправлену форму, а на більш цінний сигнал — чи є цей лід реально цільовим для бізнесу.
+
+- Очищення трафіку. Склікування, бот-активність і частина неякісних джерел були прибрані, щоб бюджет працював на бізнес-попит, а не на шум.
+
+## Чому зв’язка з CRM була критичною
+
+Без зв’язки з CRM кампанії в B2B часто оптимізуються в бік найдешевших форм, а не в бік найцінніших звернень. Після налагодження передачі офлайн-конверсій Google Ads почав навчатися на сигналі, який був ближчим до реальної якості ліда. Це дозволило поступово підняти релевантність звернень без втрати керованості за CPL.
+
+Саме цей блок зробив акаунт більш дорослим: реклама перестала жити сама по собі, а стала частиною системи, де є зв’язок між кліком, формою, перевіркою ліда і бізнес-результатом.
+
+## Результат: більше цільових звернень без роздування вартості ліда
+
+У ключовому звітному вікні кампанії дали 1,090 кваліфікованих бізнес-запитів по €11.5 за лід. Але ще важливіший підсумок за весь період у 6 місяців: обсяг цільових звернень відчутно виріс — приблизно вдвічі — при цьому вартість ліда не збільшилася.
+
+Для продажів це означало не просто більшу кількість форм, а набагато чистішу воронку. Команда перестала витрачати час на нецільові контакти, а реклама почала стабільно приводити аудиторію, яка відповідала профілю бізнесу.
+
+### Що довів цей кейс
+
+- B2B-логістика потребує не просто охоплення, а точного фільтра попиту.
+
+- DSA і PMax працюють краще, коли їх підпирає чиста семантика і зрозуміла структура ролей.
+
+- CRM та офлайн-конверсії — це не “додатковий плюс”, а ключ до якісної оптимізації в B2B.
+
+- Очищення від ботів і склікування може бути не менш важливим, ніж робота з креативами чи ставками.
+
+## Ваш B2B Google Ads приводить обсяг чи реальних клієнтів?
+
+Якщо у вас є кліки й форми, але sales не задоволений якістю звернень, проблема часто не в бюджеті, а в архітектурі попиту, CRM-сигналах і якості трафіку.
+
+Обговорити B2B аудит →
+
+---
+
+## Як ми знайшли межу масштабування Google Ads для магазину зоотоварів в Україні.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/ua-pet-supplies-scaling.html
+- Язык: uk
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+Проблема | 
+При ширшому охопленні обсяг замовлень не зростав пропорційно: якість попиту падала, а кампанії частково канібалізували одна одну. | 
+
+Рішення | 
+Пріоритизація товарів, ізоляція попиту, виключення постійних клієнтів, оптимізація фіда і фокус на PMax, Shopping та DSA. | 
+
+Всього конверсій | 
+34,923 | 
+
+Середній CPA | 
+€4.35 (Значно знижено) | 
+
+Стабільний ROAS | 
+800% – 1200% | 
+
+## Проблема: масштабування вперлося в якість попиту
+
+На старті акаунт не мав проблеми з відсутністю попиту. Проблема була складнішою: коли ми збільшували охоплення, система починала виходити в ширші аудиторії, але це не давало пропорційного зростання замовлень. Частина трафіку ставала менш якісною, а економіка менш стабільною.
+
+Окремо було видно, що Search, Shopping і Performance Max можуть перетинатися між собою. Search допомагав на старті зібрати первинний попит, але з часом почав створювати канібалізацію разом із Shopping та PMax. Тому рішення було не в тому, щоб просто збільшувати бюджет, а в тому, щоб зрозуміти: де новий попит, де повторне касання, де постійні клієнти, а де реклама забирає заслугу за вже існуючі продажі.
+
+### Ключовий висновок
+
+Ми не гналися за максимальним охопленням. Після кількох ітерацій стало зрозуміло, що найкращий результат дає не найширша аудиторія, а оптимальна робоча точка: контрольоване охоплення, правильні товарні пріоритети, виключення постійних клієнтів і підтримка попиту через повторні касання.
+
+## Що було змінено
+
+Робота тривала протягом 6 місяців і включала не одну “велику правку”, а кілька послідовних ітерацій. Основна логіка була такою: спочатку зробити попит зрозумілим, потім відокремити постійних клієнтів і канібалізацію, а вже після цього масштабувати ті категорії, де економіка тримається.
+
+### Нова робоча модель
+
+Замість розширення “в усі сторони” акаунт був зібраний навколо ролей: які кампанії збирають готовий попит, які підтримують товарні категорії, а які нагадують аудиторії про бренд і промо.
+
+- Пріоритизація товарів. Каталог приблизно з 2500 SKU був переглянутий через призму попиту, маржинальності, промо-акцій і потенціалу масштабування.
+
+- Ізоляція попиту. Постійні клієнти були відсічені з частини аудиторій, щоб не змішувати повторні покупки з новим попитом і не завищувати відчуття ефективності.
+
+- Перехід від Search до товарної логіки. Search використовувався на старті, але після виявлення канібалізації був виведений з активної структури. Фокус залишився на Performance Max, торгових кампаніях і DSA.
+
+- Оптимізація фіда і карток товарів. Заголовки товарів були переписані з урахуванням пошукового інтенту, щоб система краще розуміла, під які запити показувати товари.
+
+- Промо, банери і відео. Були запущені нові статичні банери, відео і промо-акції, щоб не тільки збирати готовий попит, а й довше нагадувати аудиторії про бренд і товарні категорії.
+
+- Робота з довірою до товарів. У програму були додані відгуки про товари, щоб підсилити рейтинг і зробити товарні картки переконливішими перед покупкою.
+
+## Створення і підтримка попиту
+
+Окрема частина роботи була не про миттєві продажі, а про довший цикл нагадування аудиторії. Статичні банери, відео, промо-акції і повторні касання допомагали підтримувати інтерес до категорій, які не завжди купують з першого контакту.
+
+У результаті Google Ads перестав бути лише інструментом збору готового попиту. Він став системою з кількох ролей: пріоритизація товарів, підтримка попиту, ремаркетинг, контроль канібалізації та робота з товарним фідом.
+
+## Результат: не максимальне охоплення, а оптимальна робоча модель
+
+Після кількох ітерацій стало зрозуміло, що безконтрольне розширення охоплення не є найкращим шляхом. Найкращий результат дала збалансована модель: пріоритетні товари, чистіший попит, відсічення постійних клієнтів, підтримка аудиторії промо і креативами та контроль того, де кампанії починають канібалізувати одна одну.
+
+У цій моделі середній CPA стабілізувався на рівні €4.35, ROAS утримувався в діапазоні 800–1200%, а загальна кількість відстежених конверсій за період склала 34,923.
+
+Головний результат був не лише в цифрах. Бізнес отримав зрозумілу відповідь: які категорії можна масштабувати, де потрібно підтримувати попит, а де розширення аудиторії вже шкодить економіці.
+
+### Висновки, які ми зробили для себе
+
+Цей етап був важливим не лише через фінальні метрики, а й через розуміння межі масштабування та ролі нових інструментів у ніші.
+
+- У кожної ніші є поріг масштабування. Більше охоплення не завжди означає більше якісних замовлень. Після певної межі ширші аудиторії можуть погіршувати економіку.
+
+- Починати потрібно з відповіді на питання: чи є попит. Якщо попит уже існує, перше завдання — правильно його зібрати, розділити і не змішувати з повторними покупками та брендовими касаннями.
+
+- Коли ніша впирається в готовий попит, його потрібно формувати. Саме тому промо, відео, банери, повторні касання і робота з товарними картками стали частиною системи, а не декоративним додатком.
+
+- Поступальний результат потребує планування. Масштабування має спиратися на бюджетування, пріоритети товарів, контроль фіда, розуміння аудиторій і послідовні ітерації, а не на просте збільшення денного бюджету.
+
+## Ваш Google Ads масштабується чи просто розширює охоплення?
+
+Якщо при збільшенні бюджету замовлення не ростуть пропорційно, проблема може бути не в попиті, а в структурі кампаній, фіді, аудиторіях або канібалізації. Почати варто з аудиту робочої моделі акаунту.
+
+Замовити аудит Google Ads →
+
+---
+
+## Захист бюджету: усунення "сміттєвих" лідів та фроду конкурентів для локального сервісу ремонту.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/ua-repair-service-efficiency.html
+- Язык: uk
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+Криза | 
+Великий обсяг кліків, але "сміттєві" ліди та відвертий клік-фрод з боку конкурентів. | 
+
+Рішення | 
+Скриптування негативних IP, периметр Brand Guard та B2B-орієнтовані DSA. | 
+
+Кваліфіковані ліди | 
+850 (Чистий трафік) | 
+
+Ціна за лід | 
+€12 | 
+
+Витрати на рекламу | 
+€10,235 | 
+
+## Невидиме спалювання бюджету
+
+У сфері локальних послуг — особливо ремонтних та аварійних — CPC (ціна за клік) традиційно є дуже високою. Це робить акаунти основною мішенню для конкурентів та фейкових запитів. Наш клієнт отримував трафік, але відділ продажів тонув у нерелевантних дзвінках та заявках від ботів, які виглядали як справжні, але ніколи не конвертувалися в замовлення.
+
+## Стратегія "Захищеного" акаунту
+
+Ми не просто оптимізували ключові слова; ми побудували оборонний периметр. Мета полягала в тому, щоб кожен витрачений євро приносив людину з реальною потребою в ремонті або B2B запит.
+
+### 4-рівневий протокол безпеки
+
+- Рівень 1: Виключення конкурентів. Кастомні скрипти для ідентифікації та автоматичного бану IP-адрес, що демонструють поведінку ботів або використовують VPN з локацій конкурентів.
+
+- Рівень 2: Периметр "Brand Guard". Спеціальна пошукова стратегія, що не дозволяла конкурентам показувати рекламу за брендовими запитами нашого клієнта.
+
+- Рівень 3: DSA з B2B-інтентом. Динамічні пошукові оголошення були обмежені лише сторінками з послугами високої цінності, відфільтровуючи тих, хто шукає "як зробити самому".
+
+- Рівень 4: Верифікація сигналів. В алгоритм Google як конверсії поверталися лише підтверджені в CRM якісні ліди, навчаючи систему ставок шукати справжніх клієнтів.
+
+## Трансформація: Якість замість обсягу
+
+До кінця другого місяця обсяг "сміттєвого" трафіку впав на 65%. Хоча загальна кількість кліків зменшилася, кількість кваліфікованих лідів різко зросла. Відділ продажів почав закривати угоди з рекордною швидкістю, тому що вони нарешті спілкувалися з людьми, яким потрібен професійний сервіс. Ми утримали стабільний CPA на рівні €12 при 850 запитах — рівень ефективності, який раніше вважався неможливим у цій ніші.
+
+## Ваш бюджет "клікають" конкуренти?
+
+Конкуренти використовують ботів, щоб знищити ваш ROI. Вам потрібен технічний захист, а не просто маркетинг.
+
+Замовити аудит клік-фроду →
+
+---
+
+## Як e-commerce магазин автоаксесуарів отримав 8,81 млн грн цінності конверсій при ROAS 1034%.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/ua-wheel-caps-ecommerce-scaling.html
+- Язык: uk
+- Опубликовано: 2026-06-15, обновлено: 2026-11-30
+
+Проблема | 
+Широкий каталог, роздрібнений попит і ризик витрачати бюджет рівномірно там, де товари мають зовсім різну комерційну цінність. | 
+
+Рішення | 
+Перебудова логіки акаунту навколо структури каталогу, сегментації попиту та контрольованого масштабування e-commerce. | 
+
+Цінність конверсій | 
+8,81 млн грн | 
+
+Витрати | 
+851 тис. грн | 
+
+Фактичний ROAS | 
+1034,33% | 
+
+## Вихідна ситуація: великий каталог і попит, який не можна вести «однією кампанією»
+
+Проєкт працює в ніші, де пошуковий попит дуже деталізований. Людина шукає не просто «ковпачки на колеса», а конкретний елемент під марку авто, тип диска або окрему групу аксесуарів. На сайті це видно навіть на рівні структури каталогу: попит розбитий по брендах, а значить і реклама не може працювати як одна широка маса без внутрішньої логіки.
+
+У таких e-commerce проєктах проблема зазвичай не в тому, що «мало реклами». Проблема в тому, що при великому асортименті бюджет легко розмивається. Частина товарів може давати стабільну цінність, інша частина — трафік без достатньої віддачі, а ще частина потребує окремої ролі в структурі. Якщо не розвести це правильно, масштабування починає шкодити економіці.
+
+### Ключовий зсув
+
+Завданням було не просто збільшити видимість магазину, а побудувати керовану рекламну систему, де можна розуміти, які частини асортименту ростуть здорово, а де розширення вже починає знижувати ефективність.
+
+## Що було зроблено
+
+Робота в таких проєктах йде не через одну кнопку чи один тип кампаній, а через архітектуру. Основна логіка полягала в тому, щоб зробити каталог керованим через рекламу, а попит — більш чистим і зрозумілим для масштабування.
+
+### Нова робоча модель
+
+Акаунт мав працювати не як плоский список товарів, а як система, де реклама розуміє різницю між групами попиту, категоріями та комерційною роллю асортименту.
+
+- Сегментація каталогу. Асортимент потребував логіки, у якій різні групи товарів можна аналізувати та масштабувати окремо, а не змішувати в одну бюджетну масу.
+
+- Розведення попиту. Брендові та категорійні сценарії потребують різної поведінки в рекламі. Це дозволяє точніше співставляти запит користувача з потрібною товарною групою.
+
+- Фокус на структурі, а не лише на охопленні. Для великого каталогу важливо не просто отримати покази, а зробити так, щоб охоплення не розвалювало окупність.
+
+- Контроль масштабування. Рішення приймаються не за принципом «додаємо бюджет всюди», а за тим, які категорії реально витримують ріст по цінності конверсій.
+
+- Орієнтація на бізнес-результат. Головна оцінка йде не по поверхневих метриках, а по зв’язці витрати, цінність конверсій і фактичний ROAS.
+
+## Чому в таких нішах критична саме структура
+
+У каталожному e-commerce Google Ads часто працює добре лише зовні: є покази, є трафік, є кліки. Але реальна ефективність починається там, де з’являється зрозуміла модель керування. У цьому кейсі цінність була саме в тому, щоб акаунт міг рости не хаотично, а через зрозумілу рекламну логіку.
+
+Коли попит розбитий по брендах, категоріях і товарних сценаріях, реклама повинна вміти відокремлювати сильні частини каталогу від другорядних. Саме це дає бізнесу не просто продажі, а прогнозовану модель росту.
+
+## Результат: сильна цінність конверсій і робоча економіка масштабу
+
+За період з 1 липня 2025 до 14 червня 2026 акаунт дав 11,7 млн показів, 8,81 млн грн цінності конверсій при 851 тис. грн витрат і фактичному ROAS 1034,33%.
+
+Ці цифри важливі не самі по собі. Вони показують, що рекламна система працювала не просто на присутність у видачі, а на бізнес-результат із сильною окупністю. Для e-commerce це означає, що акаунт може бути не просто активним, а керованим — тобто придатним для подальшого масштабування без втрати логіки.
+
+### Що довів цей кейс
+
+- У великому e-commerce каталозі результат залежить від архітектури не менше, ніж від бюджету.
+
+- Широкий асортимент не можна масштабувати однією плоскою логікою.
+
+- Категорійний і брендовий попит треба розводити так, щоб сильні товарні групи не тягнули на собі слабкі.
+
+- Справжнє масштабування починається там, де акаунт оцінюється за цінністю конверсій і ROAS, а не тільки за обсягом трафіку.
+
+## Ваш e-commerce росте за рахунок системи чи просто за рахунок витрат?
+
+Якщо у вас великий каталог і Google Ads працює, але масштабування не до кінця контрольоване, проблема часто в структурі акаунту, сегментації попиту та ролях товарних груп.
+
+Обговорити e-commerce аудит →
+
+---
+
+# Cases (English version)
+
+## Peak season rescue: how margin-based segmentation and search-intent cleanup saved the BBQ season for a grill brand.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/bbq-grills-scaling.html
+- Язык: en
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+Client | 
+Ukrainian BBQ equipment manufacturer with a direct-to-consumer online store | 
+
+Catalog | 
+400+ SKUs: charcoal grills (portable, stationary, with lid), cauldrons, cauldron stoves, wood stoves, skewer sets, accessories | 
+
+Model | 
+In-house manufacturing + own store; 1–3 day delivery across Ukraine | 
+
+Demand | 
+Sharply seasonal — peak demand in spring and summer | 
+
+Channel | 
+Google Ads: Shopping, Performance Max, DSA | 
+
+Critical flaw | 
+Flat Shopping structure that ignored per-product profitability | 
+
+Strategy | 
+Margin-based segmentation, search-intent audit, SKU cleanup, PMax restructuring | 
+
+Revenue (season) | 
+€157,642 | 
+
+Ad spend (season) | 
+€23,217 | 
+
+Final ROAS | 
+679% | 
+
+## Why the season started in loss
+
+The store entered its most important sales window with an outdated structure: 400+ SKUs sitting in one flat Shopping campaign. To the algorithm, a €15 grill cleaner and a €2,000 professional smoker looked almost the same.
+
+The outcome was predictable: budget drifted to cheap accessories with high click volume, while the expensive grills that actually generated profit were starved of impressions and funding. Meanwhile, informational traffic — DIY, repairs, recipes — was flowing into the account with no realistic chance of converting.
+
+For a seasonal business this hurts twice: the demand window is short, and every week spent advertising the wrong products never comes back.
+
+## The turn: from traffic to profit
+
+Scaling e-commerce is not about raising bids. It is about allocating budget smarter. We dropped the all-in-one approach and rebuilt the account around real business profitability instead of a catalog-wide average ROAS.
+
+### Margin-first logic
+
+- Tier 1: premium segment. Expensive grills moved into dedicated PMax campaigns with higher ROAS targets — they received the bulk of the budget.
+
+- Tier 2: accessories. Lower-margin items moved to standard Shopping campaigns with more conservative bidding, adding revenue without eating the budget of key categories.
+
+- Tier 3: long-tail DSA. Dynamic Search Ads captured narrow seasonal queries that classic keyword lists miss.
+
+- Search-intent hygiene. Commercial demand was separated from informational noise (DIY, repairs, recipes), freeing roughly 15% of budget that used to go to the wrong place.
+
+## Surgical work on the assortment
+
+Scaling required more than structure — it required cutting what was dragging the budget down.
+
+Removing dud products. At SKU level we found items that collected clicks but produced no sales. Removing them redirected more than €1,000 per month into positions that actually converted.
+
+Audience signals. We used the strongest search queries as signals for PMax, which accelerated algorithm learning and reached higher-intent audiences faster.
+
+Product layer for the season. Campaign priorities were set by margin and stock — not by traffic volume.
+
+## Result: budget working on margin, not volume
+
+At the peak of the season the account was not just spending more — it was spending more precisely. GA4 showed a 45% increase in average order value as focus shifted to premium items. The final window delivered €157k revenue at 6.7x return, and CAC stayed stable despite the aggressive budget ramp.
+
+Revenue, seasonal window | €157,642 | 
+
+Ad spend | €23,217 | 
+
+ROAS | 679% (6.7x) | 
+
+Average order value | +45% | 
+
+Budget freed from off-target traffic | ~15% | 
+
+Redirected from dud SKUs | €1,000+ / month | 
+
+In effect, the account moved to POAS (Profit on Ad Spend) logic — advertising working toward profit in priority product segments, not just revenue.
+
+## Where the account stands now
+
+The work did not stop with the season. A control snapshot from Google Ads (July 2026) shows the model holding at a much larger budget:
+
+Spend, last 7 days | UAH 77,211 | 
+
+Conversion value, last 7 days | UAH 615,968 | 
+
+ROAS, last 7 days | 7.98 (798%) | 
+
+Conversions, last 7 days | 133 | 
+
+Projected monthly spend | ~UAH 349,576 | 
+
+Season figures are reported in euros (as in the client report); the current snapshot is in UAH from the Google Ads account.
+
+## What we took away from this
+
+- Catalog-average ROAS lies. With 400+ SKUs in one campaign, a “healthy” average can hide loss-making categories.
+
+- In seasonal business, structure beats bidding. Raising tROAS is easier than mapping products to margin tiers — and far less effective.
+
+- Informational traffic is a tax. In a short seasonal window it costs more than in year-round e-commerce.
+
+- Decisions belong at SKU level, not campaign level — that is where you see what earns and what only collects clicks.
+
+## Is your budget going to the wrong products?
+
+A flat account structure hides losses across categories and SKUs. An audit shows where budget earns profit — and where it just burns.
+
+Get a profitability audit →
+
+---
+
+## Cleaning Up UK B2B Logistics Demand and Doubling Qualified Lead Volume.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/logistics-b2b-uk.html
+- Язык: en
+- Опубликовано: 2026-06-08, обновлено: 2026-11-30
+
+Problem | 
+Low lead volume, expensive inquiries, incomplete tracking, and noisy traffic that sales could not trust. | 
+
+Solution | 
+Search / DSA / PMax rebuild, creatives, CRM feedback loop, offline conversions, and traffic cleanup. | 
+
+Key Window | 
+1,090 qualified business inquiries | 
+
+Cost Per Lead | 
+€11.5 | 
+
+Engagement | 
+6 months | 
+
+## The Problem: Traffic existed, but sales did not trust the quality
+
+The client operated in a complex B2B niche where advertising needed to generate more than form fills. It needed to bring in companies that genuinely required an international freight partner. At the start, the account was not producing a stable stream of commercially relevant inquiries. Lead volume was limited, lead cost was inconsistent, and the sales team had poor visibility into which campaigns were actually generating valuable B2B demand.
+
+Tracking was another major weakness. The system could record a form submission, but it was not feeding Google a strong enough signal about which leads were truly valuable to the business. On top of that, there were recurring issues with low-quality traffic: unqualified inquiries, click fraud, and bot activity that distorted performance and diluted spend.
+
+### The Key Shift
+
+The goal was not simply to add more traffic. The goal was to build a structure that separated real B2B demand from noise, trained the platform on lead quality, and gave sales a lead flow they could actually work with.
+
+## What Changed
+
+The engagement lasted 6 months and moved across multiple layers at once: campaign structure, keyword strategy, creative support, tracking, CRM feedback, and technical traffic cleanup.
+
+### The New Operating Model
+
+The account was rebuilt so each layer had one job: capture hot intent, surface long-tail B2B demand, expand relevant reach, and feed quality signals back from the CRM.
+
+- B2B Search as a filter, not a broad-reach layer. Keyword coverage was cleaned of consumer and mixed-intent queries. Search became a precision layer for commercial B2B demand.
+
+- Large-scale negative keyword cleanup. This removed a meaningful share of unqualified demand and reduced spend on traffic outside the client profile.
+
+- DSA for the long tail. DSA surfaced specific freight and shipping queries that are difficult to map manually, especially in a service-driven B2B category.
+
+- PMax and display creatives. Performance Max and creative-led support helped extend reach into relevant business audiences instead of relying only on existing search demand.
+
+- CRM feedback loop and offline conversions. Optimization moved beyond form fills and started learning from a better signal: whether the inquiry was actually sales-qualified.
+
+- Traffic cleanup. Click fraud, bot activity, and other low-value traffic sources were reduced so the budget could work on real commercial demand.
+
+## Why CRM Integration Mattered
+
+In B2B, campaigns often drift toward the cheapest forms unless the platform is taught what a valuable lead actually looks like. Once offline conversion feedback was connected, Google Ads began learning from signals much closer to real lead quality. That made it possible to improve lead relevance without losing control of CPL.
+
+This was the turning point that made the account more mature: advertising was no longer operating in isolation, but as part of a system connecting click, form, lead validation, and business value.
+
+## The Outcome: More Qualified Demand Without Inflating CPL
+
+In the key reporting window, the campaigns delivered 1,090 qualified business inquiries at €11.5 per lead. Over the full 6-month engagement, qualified lead volume grew materially — roughly doubling — while lead cost remained stable.
+
+For the sales team, the impact was larger than the headline metric. The funnel became cleaner, time was no longer wasted on obviously poor-fit inquiries, and paid traffic began to produce a more commercially relevant stream of leads.
+
+### What This Case Proved
+
+- B2B logistics needs demand filtration, not just reach.
+
+- DSA and PMax perform better when supported by a clean keyword base and clear campaign roles.
+
+- CRM and offline conversions are not optional extras in B2B. They are the foundation of better optimization.
+
+- Removing bots and click fraud can matter as much as creative or bidding work.
+
+## Is your B2B Google Ads bringing volume or actual buyers?
+
+If you have clicks and forms but sales still questions quality, the issue is often not budget. It is demand architecture, CRM signals, and traffic quality.
+
+Discuss a B2B audit →
+
+---
+
+## Finding the Google Ads Scaling Ceiling for a Pet Supplies Store in Ukraine.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/pet-supplies-scaling.html
+- Язык: en
+- Опубликовано: 2026-04-15, обновлено: 2026-11-30
+
+The Problem | 
+When reach expanded, orders did not grow proportionally. Demand quality dropped and campaigns began to cannibalize each other. | 
+
+The Solution | 
+Product prioritization, demand isolation, returning customer exclusions, feed optimization, and a focus on PMax, Shopping and DSA. | 
+
+Total Conversions | 
+34,923 | 
+
+Average CPA | 
+€4.35 (Significantly reduced) | 
+
+Stabilized ROAS | 
+800% – 1200% | 
+
+## The Problem: Scaling Hit Demand Quality, Not Just Budget
+
+At the start, the account did not suffer from a lack of demand. The harder problem was that increasing reach pushed the system into broader audiences, and that did not create proportional order growth. Some traffic became less qualified, and the economics became less stable.
+
+Search, Shopping and Performance Max were also able to overlap. Search helped collect initial demand at the beginning, but over time it started to cannibalize demand together with Shopping and PMax. The solution was not to simply increase spend, but to understand where new demand came from, where repeated touchpoints mattered, where returning customers should be excluded, and where ads were taking credit for sales that were already likely to happen.
+
+### Key Insight
+
+We did not chase maximum reach. After several iterations, it became clear that the best result came from an optimal working point: controlled reach, correct product priorities, returning customer exclusions and demand support through repeated audience touchpoints.
+
+## What Changed
+
+The work lasted 6 months and was not one large switch. It was a sequence of iterations: first make demand easier to read, then separate returning customers and cannibalization, and only then scale the categories where the economics held up.
+
+### The New Working Model
+
+Instead of expanding in every direction, the account was rebuilt around clear roles: which campaigns collect ready demand, which support product categories, and which remind audiences about the brand and promotions.
+
+- Product prioritization. A catalog of roughly 2,500 SKUs was reviewed through demand, margin, promotion logic and scaling potential.
+
+- Demand isolation. Returning customers were excluded from part of the audiences to avoid mixing repeat purchases with new demand and overstating efficiency.
+
+- Shift from Search to product-led demand. Search was useful at the start, but after cannibalization became visible, it was removed from the active structure. The account focused on Performance Max, Shopping campaigns and DSA.
+
+- Feed and product card optimization. Product titles were rewritten around search intent so the system could better match products to relevant queries.
+
+- Promotions, banners and video. New static banners, video creatives and promo campaigns were launched to support category demand and keep reminding audiences about the brand.
+
+- Trust signals on product cards. Product reviews were added to improve ratings and make product cards more convincing before purchase.
+
+## Demand Creation and Demand Support
+
+A separate part of the work was not about immediate sales, but about a longer cycle of reminding the audience. Static banners, video, promotions and repeated touchpoints helped support interest in categories that are not always purchased after the first interaction.
+
+As a result, Google Ads stopped being only a tool for harvesting existing demand. It became a system with several roles: product prioritization, demand support, remarketing, cannibalization control and product feed improvement.
+
+## The Outcome: Not Maximum Reach, but a Better Working Model
+
+After several iterations, it became clear that uncontrolled reach expansion was not the best path. The best result came from a balanced model: priority products, cleaner demand, returning customer exclusions, audience support through promos and creatives, and control over where campaigns started to cannibalize each other.
+
+In this model, average CPA stabilized at €4.35, ROAS held in the 800–1200% range, and the account tracked 34,923 conversions during the analyzed period.
+
+The main result was not only the final metrics. The business gained a clearer answer to which categories could be scaled, where demand needed support, and where expanding the audience started to damage the economics.
+
+### What We Learned
+
+This stage mattered not only because of the final metrics, but because it clarified the scaling ceiling and the role of new tools in the niche.
+
+- Every niche has a scaling ceiling. More reach does not always mean more qualified orders. After a certain point, broader audiences can make the economics worse.
+
+- The first question is whether demand already exists. If demand exists, the first job is to collect it correctly, separate it, and avoid mixing it with repeat purchases or branded touchpoints.
+
+- When ready demand is exhausted, demand has to be created. This is why promotions, video, banners, repeated touchpoints and product card improvements became part of the system, not decoration.
+
+- Steady growth needs planning. Scaling has to be tied to budgeting, product priorities, feed control, audience logic and iterative testing, not just higher daily spend.
+
+## Is your Google Ads account scaling or just expanding reach?
+
+If orders do not grow proportionally when budget increases, the issue may be campaign structure, feed quality, audience logic or cannibalization. The first step is auditing the working model of the account.
+
+Request a Google Ads Audit →
+
+---
+
+## The High-Ticket Guard: Eliminating Lead Junk and Competitor Fraud in Local Repair Services.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/repair-service-efficiency.html
+- Язык: en
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+The Crisis | 
+High click volume but "junk" leads and blatant competitor click fraud. | 
+
+The Solution | 
+Negative IP Scripting, Brand Guard Perimeter, and B2B-focused DSA. | 
+
+Qualified Leads | 
+850 (Clean Traffic) | 
+
+Cost Per Lead | 
+€12 | 
+
+Ad Spend | 
+€10,235 | 
+
+## The Invisible Budget Burn
+
+In local service industries—especially repair and emergency services—CPC (Cost Per Click) is notoriously high. This makes the account a primary target for competitor click fraud and low-quality broad-match queries. Our client was getting traffic, but their sales team was drowning in irrelevant calls and bot submissions that looked like real leads but never converted.
+
+## The "Hardened" Account Strategy
+
+We didn't just optimize keywords; we built a defense perimeter. The goal was to ensure that every euro spent was a person with an actual broken appliance or a B2B repair request.
+
+### The 4-Layer Security Protocol
+
+- Layer 1: Competitor Exclusion. Custom scripts to identify and automatically exclude IP addresses demonstrating bot-like behavior or VPN traffic from competitor locations.
+
+- Layer 2: The "Brand Guard". A dedicated search perimeter ensuring competitor brands couldn't trigger ads for the client’s high-converting brand terms.
+
+- Layer 3: B2B Intent DSA. Dynamic Search Ads were limited to landing pages with high-value service content, filtering out DIY-ers looking for "how-to" advice.
+
+- Layer 4: Signal Verification. Only qualified leads (CRM verified) were fed back to the Google algorithm as conversions, training the bidding system to find actual customers.
+
+## The Transformation: Quality over Volume
+
+By the end of the second month, the "junk" volume dropped by 65%. While the total click volume was lower, the qualified lead volume surged. The sales team began converting inquiries at a record rate because they were finally speaking to people who needed a professional service, not bots or competitors testing the ads. We held a steady €12 CPA across 850 inquiries — an efficiency level previously thought impossible in this niche.
+
+## Is your local service budget being "clicked" away?
+
+Competitors are using bots to kill your ROI. You need a technical shield, not just a marketer.
+
+Request a Click Fraud Audit →
+
+---
+
+## How an auto accessories e-commerce store generated about €170k in conversion value at 1034% ROAS.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/cases/wheel-caps-ecommerce-scaling.html
+- Язык: en
+- Опубликовано: 2026-06-15, обновлено: 2026-11-30
+
+Problem | 
+Wide catalog, fragmented demand, and a real risk of spreading budget evenly across products with very different commercial value. | 
+
+Solution | 
+Rebuilt the account around catalog structure, demand segmentation, and controlled e-commerce scaling. | 
+
+Conversion Value | 
+~€170k equivalent | 
+
+Spend | 
+UAH 851k | 
+
+Actual ROAS | 
+1034.33% | 
+
+## The Starting Point: A large catalog and demand that could not be managed as one flat campaign
+
+The project sits in a category where search demand is highly specific. Users are not simply looking for “wheel caps”, but for a product that matches a particular car brand, wheel style, or accessory type. That is visible even on the site structure itself: demand is split by brands, which means the ad account cannot be run as one undifferentiated block without losing control.
+
+In e-commerce projects like this, the challenge is rarely “not enough advertising”. The challenge is budget dilution. Some product groups can produce strong value consistently, others drive traffic with weaker commercial impact, and still others need a different role in the account. Without the right structure, scaling starts to hurt unit economics instead of helping them.
+
+### The Key Shift
+
+The job was not to increase visibility in the abstract. The job was to create a controllable paid acquisition system where it was clear which parts of the catalog could scale cleanly and where additional reach would begin to damage efficiency.
+
+## What Changed
+
+Work in projects like this is never about one button or one campaign type. It is about architecture. The goal was to make the catalog manageable through advertising, while making demand cleaner and easier to scale profitably.
+
+### The New Operating Model
+
+The account needed to behave not like a flat list of products, but like a system where advertising understood the difference between demand layers, category roles, and the commercial function of each product group.
+
+- Catalog segmentation. Different groups of products needed to be analyzed and scaled separately instead of being blended into one budget pool.
+
+- Demand separation. Branded and category-level scenarios require different advertising behavior. That allows search intent to be matched more precisely to the right product group.
+
+- Structure over raw reach. In a large catalog, the goal is not just more visibility, but visibility that does not break efficiency.
+
+- Controlled scaling. Budget decisions should not follow a flat “push more everywhere” logic. They should follow which categories can actually sustain more conversion value.
+
+- Business-first measurement. Performance is judged through the relationship between spend, conversion value, and actual ROAS, not through surface-level engagement metrics alone.
+
+## Why structure matters so much in this kind of niche
+
+In catalog e-commerce, Google Ads often looks fine on the surface: impressions, traffic, clicks. But real performance begins when the account becomes governable. The real value in this case was making the account capable of growth through a clearer economic logic instead of through broad exposure alone.
+
+When demand is spread across brands, categories, and specific purchase scenarios, advertising needs to separate high-value parts of the catalog from secondary ones. That is what turns paid traffic from activity into a repeatable growth model.
+
+## The Outcome: Strong conversion value and a working scale model
+
+From July 1, 2025 through June 14, 2026, the account generated 11.7M impressions, about €170k equivalent conversion value (reported in-platform as UAH 8.81M), UAH 851k in spend, and an actual ROAS of 1034.33%.
+
+Those numbers matter not because they look impressive in a dashboard, but because they indicate that the advertising system was producing business value with strong payback. For an e-commerce business, that means the account was not merely active. It was structurally usable for further scaling without losing control.
+
+### What this case proved
+
+- In large-catalog e-commerce, results depend on architecture as much as on budget.
+
+- Wide assortments cannot be scaled with one flat logic.
+
+- Category and brand demand need to be separated so strong product groups do not subsidize weak ones.
+
+- True scaling begins when the account is managed through conversion value and ROAS, not through traffic volume alone.
+
+## Is your e-commerce growth driven by structure or just by spend?
+
+If you run a large catalog and Google Ads is active but scaling still feels hard to control, the issue is often account structure, demand segmentation, and the role assigned to each product group.
+
+Discuss an e-commerce audit →
+
+---
+
+# Рішення та послуги (українська)
+
+## "Податок на рекламу" — це опціонально: зупиніть конкурентів та ботів, що вимивають ваш бюджет.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/solutions/ua-click-fraud-protection.html
+- Язык: uk
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+## Механіку скликивання
+
+Якщо ви перебуваєте в конкурентній ніші, такій як домашні послуги, юриспруденція або B2B софт, ваші конкуренти мають всі стимули "вибити вас з аукціону". Це високоефективно для них, дешево і катастрофічно для вас. Більшість маркетологів сподіваються, що внутрішня система Google Ads все виявить. Реальність? Google ловить лише найочевидніші бот-ферми, залишаючи вам рахунок за все інше.
+
+Наша методологія переходить від пасивного спостереження до активної оборони периметра .
+
+01 
+Технічний периметр (Скрипти) 
+Кастомні скрипти виключення IP, що моніторять поведінку в реальному часі. Ми автоматично блокуємо IP-адреси, що демонструють патерни ботів, перш ніж вони зможуть клікнути знову.
+
+02 
+Активний моніторинг (Software) 
+Інтеграція з індустріальними інструментами на кшталт ClickCease або Lunio, але з експертним наглядом. Ми налаштовуємо правила так, щоб уникати помилкових спрацювань, які вбивають реальні продажі.
+
+03 
+Ручний аудит логів (Деталізація) 
+Періодичні глибокі аудити даних GA4 для пошуку аномалій, які пропускають автоматичні інструменти — наприклад, "клік-ферми", що повільно вичерпують ваш бюджет протягом декількох днів з унікальних IP.
+
+## Перевірено на практиці
+
+Система захисту хороша лише тоді, коли вона показує результат. Ми розгорнули архітектуру "Щита" в десятках акаунтів, де ціна кліку починається від €10 і сягає €60.
+
+Результат стратегії: LeadGen 
+
+### Перемога над фродом конкурентів у ніші локального ремонту.
+
+Як ми втримали CPA на рівні €11.5 для понад 1,000 лідів, відсікаючи понад €3,000/міс бот-трафіку та кліків конкурентів.
+
+Читати техніку розбору → 
+
+## Чому стандартні налаштування не працюють
+
+Більшість агентств просто ставлять "галочку" в налаштуваннях і називають це "захистом". Ми ставимося до цього як до кібербезпеки. Ми будуємо периметри негативних аудиторій, точний геофенсинг для виключення офісів конкурентів та використовуємо пошукові бар'єри для захисту бренду.
+
+## Ваш бюджет крадуть?
+
+Припиніть гадати і почніть захищатися. 15-хвилинна діагностика може показати, скільки ви втрачаєте через ботів.
+
+Отримати безкоштовний аудит →
+
+---
+
+## Фрагментований лідер: 10-сторінковий аудит Relevance Digital S.A.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/solutions/ua-marketing-audit-relevance.html
+- Язык: uk
+- Опубликовано: 2026-04-17, обновлено: 2026-11-30
+
+Експертний висновок 
+«Relevance Digital S.A. володіє технічними компетенціями для домінування в регіоні EMEA, проте її цифрова вітрина страждає від „корпоративного егоїзму“. Провалюючи „тест 5 секунд“ і приховуючи унікальні переваги, агенція створює бар'єри для ентерпрайз-лідів, втрачаючи мільйони євро потенційного обороту».
+
+МОДУЛЬ 01 
+
+## Провал першого екрана
+
+Секція над згином (Above the Fold) провалює «тест 5 секунд». Відвідувач не може визначити за 5 секунд, чим саме займається компанія або яку проблему вона вирішує.
+
+Аналіз заголовка | 
+“We help businesses stay Relevant in an ever evolving digital world.”
+
+Вердикт: загальна фраза на рівні безкоштовного шаблону Wix. | 
+
+Інформаційна цінність | 
+Нульова. Гра слів навколо назви бренду не несе ціннісної пропозиції для ентерпрайз-клієнта з бюджетом €50k/міс. | 
+
+Візуальний конфлікт | 
+Фонове зображення показує офіс, а не результати. Це говорить “у нас гарний офіс”, а не “ми приносимо вам гроші”. | 
+
+— 
+
+Переосмислення структури 
+Замінити заголовок на: “Ми забезпечуємо вимірюване зростання для провідних брендів Греції через перфоманс-маркетинг на основі даних.”
+
+— 
+
+Впровадження Dual CTA 
+Замінити єдину кнопку “Contact Us” на: Основна — “Наші результати” (Довіра), Друрядна — “Отримати безкоштовний аудит” (Низький бар'єр).
+
+МОДУЛЬ 02 
+
+## Фрагментація УТП
+
+Relevance — єдина агенція в Греції, сертифікована за всіма 6 інструментами Google Marketing Platform. Цей диференціатор світового рівня наразі невидимий для відвідувача.
+
+Елемент УТП | 
+Поточна видимість | 
+Стратегічний ризик | 
+
+Статус Top 4% EMEA | 
+Бейдж у футері | 
+80% користувачів ніколи його не побачать. Трафік іде геть до отримання доказів. | 
+
+6/6 GMP Сертифікація | 
+Лише в блозі (липень 2025) | 
+Найсильніша технічна перевага похована в архівах новин. | 
+
+180+ Експертів | 
+Статистика під Hero | 
+Фактичне число без контексту ROI. Сприймається як статистика “конвеєра”. | 
+
+МОДУЛЬ 03 
+
+## Криза довіри: анонімність
+
+У грецькій B2B культурі довіра персональна. Relevance позиціонує себе як анонімну масу з 180 експертів, що є тривожним сигналом для великого бізнесу.
+
+Обличчя команди | 
+Відсутні | 
+Ні CEO, ні керівника Performance. Немає особи, відповідальної за бюджет €50k+/міс. | 
+
+Відгуки | 
+Частково | 
+Лише текст. Без фото, без відео, без профілів у LinkedIn. Сприймаються як непевні. | 
+
+Зовнішні докази | 
+Частково | 
+Логотипи strong (Novibet), але в самих кейсах бракує конкретних цифр (CPA, Value). | 
+
+МОДУЛЬ 04 
+
+## Аналіз семантичного фокуса
+
+Контент на 75% зосереджений на “характеристиках” (агенції) і лише на 25% на “вигодах” (клієнта). Це класичний випадок корпоративного егоїзму .
+
+Поточне (Характеристика) 
+“Цифрова трансформація для зростання бізнесу — стратегії прискорення.”
+
+Рекомендоване (Вигода) 
+“Ми збільшуємо ваш дохід через перфоманс-канали — в середньому +52% ROAS у перший рік.”
+
+“Ентерпрайз-клієнт хоче чути 'Ви', 'Ваш бізнес', 'Ваше зростання'. Relevance пише майже виключно про 'Ми', 'Наш', 'Relevance'.”
+
+МОДУЛЬ 05 
+
+## Матриця переконання
+
+З 6 ключових важелів впливу (Чалдіні) використовується лише один, і той — слабко. Сайт втрачає 80-90% трафіку через відсутність драбини залучення.
+
+Взаємність | 
+Відсутня | 
+Жодних безкоштовних гайдів чи калькуляторів. Відвідувачі йдуть, не отримавши жодної цінності. | 
+
+Дефіцит | 
+Відсутній | 
+Пропозиція виглядає загальною. Рекомендація: “Беремо лише 3 нових ентерпрайз-клієнти на квартал.” | 
+
+Авторитет | 
+Частково | 
+Бейдж Premier Partner захований у футері. Його місце — у Hero-секції. | 
+
+МОДУЛЬ 06 
+
+## Аудит точок тертя
+
+Немає проміжних етапів. Модель “Все або нічого” — або ви підписуєте контракт, або йдете геть. Відсутні будь-які мікро-конверсії.
+
+— 
+
+Дефіцит лід-магнітів 
+Впровадження безкоштовного експрес-аудиту Google Ads збільшить захоплення лідів у 3-5 разів.
+
+— 
+
+Технічне тертя 
+Cookie-банер закриває заголовок при першому візиті. Критичний бар'єр перед будь-якою взаємодією.
+
+СТРАТЕГІЧНА ЗБРОЯ 
+
+## 'Greek Digital Benchmark'
+
+Relevance володіє даними від 300+ клієнтів. Жоден конкурент не має такого обсягу. Запустивши щоквартальний звіт “Greek Digital Benchmark Report”, Relevance може перестати бути підрядником і стати Головним Джерелом Істини для всього грецького ринку.
+
+### Автор аудиту: Ярослав Жакун
+
+Спеціаліст з архітектури Google Ads та AI-перфомансу.
+
+Поспілкуватися з автором →
+
+---
+
+# Solutions (English)
+
+## The "Ad Tax" is Optional: Stop Competitors and Bots from Draining Your Google Ads Budget.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/solutions/click-fraud-protection.html
+- Язык: en
+- Опубликовано: 2026-04-16, обновлено: 2026-11-30
+
+## The Mechanics of Click Fraud
+
+If you're in a competitive niche like home services, law, or B2B software, your competitors have every incentive to "click you away." It’s highly effective, cheap for them, and disastrous for you. Most marketers hope the Google Ads internal detection catches it. The reality? Google only catches the most obvious bot farms, leaving you to pay for the sophisticated stuff.
+
+Our methodology shifts from passive observation to active perimeter defense .
+
+01 
+The Technical Perimeter (Scripts) 
+Custom-written IP exclusion scripts that monitor real-time behavior. We automatically block IPs that demonstrate bot-like patterns before they can click again.
+
+02 
+Active Monitoring (Software) 
+Integration with industry-standard tools like ClickCease or Lunio, but with expert manual overwatch. We tune the rules to prevent false positives that kill real sales.
+
+03 
+Manual Log Audit (Human Detail) 
+Periodic deep audits of GA4 log data to find anomalies that automated tools miss—like "Click farms" that slowly drain your budget across multiple days from unique IPs.
+
+## Proven in the Field
+
+A defense system is only as good as its track record. We've deployed this "Shield" architecture across dozens of high-stakes accounts where the click price starts at €10 and goes as high as €60.
+
+Strategy Record: LeadGen 
+
+### Defeating competitor fraud in the Local Repair Niche.
+
+How we held a €11.5 CPA for 1,000+ leads by stripping out over €3,000/mo in bot and competitor traffic.
+
+Read Technical Breakdown → 
+
+## Why Generic Settings Fail
+
+Most agencies check a box in the settings and call it "protection." We treat it like cybersecurity. We build negative audience perimeters, geofence ads precisely to exclude competitor office clusters, and use search-only brand guards to prevent poaching.
+
+## Is your budget being stolen?
+
+Stop guessing and start defending. A 15-minute diagnostic can reveal how much you're losing to bots.
+
+Get a Free Fraud Audit →
+
+---
+
+## The GTM Event Agent: Automating 90% of Tracking Setup
+
+- URL: https://yaroslav775-eng.github.io/portfolio/solutions/gtm-event-setup-agent.html
+- Язык: en
+- Опубликовано: 2026-05-07, обновлено: 2026-11-30
+
+The Innovation 
+"Manual event configuration is a legacy bottleneck. My AI GTM Agent scans a website's structural DNA, identifies high-value conversion points, and generates ready-to-import GA4 event schemas. What used to take hours of manual QA now happens in seconds."
+
+STEP 01 
+
+## Structural DNA Extraction
+
+The agent uses Large Language Models to 'see' the website like a specialist. It doesn't just look for buttons; it understands the intent behind the design.
+
+Input Method | 
+HTML Stream or Live URL Scan. | 
+
+Logic Engine | 
+Proprietary prompt-engineering layer specialized in GTM DOM-traversal. | 
+
+Output Type | 
+Markdown Implementation Plan + JSON Container Config. | 
+
+STEP 02 
+
+## From Code to Events
+
+Example of how the agent transforms raw HTML into a GTM strategy:
+
+Raw HTML Input 
+
+<button class="btn-primary" id="lead_submit">
+
+  Get Free Audit
+
+</button>
+
+AI Agent Output 
+
+Event: generate_lead
+
+Trigger: Click ID equals 'lead_submit'
+
+Params: button_text, page_path
+
+BENEFITS 
+
+## Why Use an AI-Driven Agent?
+
+— 
+
+Eliminating Human Error 
+AI doesn't typo CSS selectors or misinterpret GA4 naming conventions.
+
+— 
+
+Rapid Scaling 
+Perfect for agencies managing 50+ accounts. Standardizing tracking across an entire portfolio in a single afternoon.
+
+— 
+
+Strategic Depth 
+The agent suggests not just 'clicks', but 'micro-conversions' (scroll depth on key paragraphs, video engagement) that humans often skip.
+
+LIVE DEMO 
+
+## Deploy the Agent on Your Site
+
+I build custom internal tools for my clients. This GTM agent is part of a larger Site Intelligence Suite that I use to ensure every campaign has a perfect data foundation before spending a single dollar.
+
+### Automation by Iaroslav Zhakun
+
+Bridges the gap between raw data and business results.
+
+Request Agent Access →
+
+---
+
+## The Fragmented Hero: A 10-Page Audit of Relevance Digital S.A.
+
+- URL: https://yaroslav775-eng.github.io/portfolio/solutions/marketing-audit-relevance.html
+- Язык: en
+- Опубликовано: 2026-04-17, обновлено: 2026-11-30
+
+Executive Verdict 
+"Relevance Digital S.A. possesses the technical credentials to dominate the EMEA region, yet its digital storefront suffers from 'Corporate Egoism'. By failing the 5-second test and burying its unique differentiators, the agency creates significant friction for enterprise leads, leaving €XX million in potential pipeline on the table."
+
+MODULE 01 
+
+## The Above-the-Fold Failure
+
+The above-the-fold section fails the '5-second test'. A visitor cannot determine within 5 seconds what the company specifically does or what problem it solves.
+
+Headline Analysis | 
+“We help businesses stay Relevant in an ever evolving digital world.”
+
+Verdict: Generic phrase at the level of a Wix template. | 
+
+Informational Value | 
+Zero. 'Stay Relevant' is a pun on the brand name, but it delivers no value proposition for an enterprise client with a €50K/month budget. | 
+
+Visual Conflict | 
+Background image shows an office reception, not results. This says “we have a nice office”, not “we make you money.” | 
+
+— 
+
+Structural Redesign 
+Replace the headline with: 'We drive measurable growth for Greece's top brands through data-led performance marketing.' 
+
+— 
+
+Dual CTA Implementation 
+Replace single 'Contact Us' with: Primary — 'See Our Results' (Social Proof), Secondary — 'Get a Free Audit' (Low commitment).
+
+MODULE 02 
+
+## USP Fragmentation
+
+Relevance is the only agency in Greece certified across all 6 Google Marketing Platform tools. This world-class differentiator is currently invisible to the landing page visitor.
+
+USP Element | 
+Current Visibility | 
+Strategic Risk | 
+
+Top 4% EMEA Ranking | 
+Badge in footer | 
+80% of users never see it. High-intent traffic bounces before reaching the proof. | 
+
+6/6 GMP Certification | 
+Blog only (July 2025) | 
+Strongest technical advantage is buried in chronos, not logic. | 
+
+180+ Experts | 
+Stats below hero | 
+Factual number with no ROI context. Feels like a 'factory' stat. | 
+
+MODULE 03 
+
+## The Trust Gap: Facelessness
+
+In Greek B2B culture, trust is personal. Relevance positions itself as an anonymous mass of 180 experts, which is a red flag for enterprise clients.
+
+Team Faces | 
+Absent | 
+No CEO, no Head of Performance. No person to be accountable for the €50K/mo spend. | 
+
+Testimonials | 
+Partial | 
+Text-only. No photos, no videos, no LinkedIn profiles. Perceived as potentially fabricated. | 
+
+External Proof | 
+Partial | 
+Logos like Novibet are strong, but the actual case studies lack consistent numbers (Value, CPA). | 
+
+MODULE 04 
+
+## Semantic Focus Analysis
+
+Copy is 75% focused on 'features' (the agency) and only 25% on 'benefits' (the client). This is a classic case of Corporate Egoism .
+
+Current (Feature) 
+“Digital Transformation for Business Growth — Growth Acceleration Strategies”
+
+Recommended (Benefit) 
+“We grow your revenue through performance channels — on average +52% ROAS in year one.”
+
+"The enterprise client wants to hear 'You', 'Your business', 'Your growth'. Relevance writes almost exclusively about 'We', 'Our', 'Relevance'."
+
+MODULE 05 
+
+## The Persuasion Matrix
+
+Of the 6 key trigger levers (Cialdini), only one is used, and it is executed weakly. The site leaks 80-90% of traffic because it has no engagement ladder.
+
+Reciprocity | 
+Absent | 
+No free guides, no audits, no calculators. Visitors leave without receiving any value. | 
+
+Scarcity | 
+Absent | 
+Offer feels generic. Recommendation: “Onboarding only 3 new enterprise clients per quarter.” | 
+
+Authority | 
+Partial | 
+Premier Partner badge is hidden in the footer. Move it to the Hero section immediately. | 
+
+MODULE 06 
+
+## Friction Audit
+
+There is no intermediate step. It is 'All or Nothing' — either you contact them for a high-value contract, or you leave. There are no micro-conversions.
+
+— 
+
+Lead Magnet Deficit 
+Implementing a 'Free Express Google Ads Audit' in exchange for an email would increase lead capture by 3-5x.
+
+— 
+
+Cookie Friction 
+The cookie popup covers the hero headline on first visit. A critical UX barrier before any interaction.
+
+STRATEGIC WEAPON 
+
+## The 'Greek Digital Benchmark'
+
+Relevance holds data from 300+ clients. No competitor can match this volume. By launching a quarterly "Greek Digital Benchmark Report," Relevance can stop being a vendor and become the ultimate Source of Truth for the entire Greek market.
+
+### Audit by Iaroslav Zhakun
+
+Specialist in Google Ads Architecture & AI-Driven Performance.
+
+Consult with the Author →
+
+---

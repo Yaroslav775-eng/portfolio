@@ -33,3 +33,6 @@
 - Telegram: https://t.me/Yaroslav797
 - Email: yaroslav.zhakun@gmail.com
 - LinkedIn: https://www.linkedin.com/in/iaroslav-zhakun-399550271/
+
+## Повні тексти кейсів
+- https://yaroslav775-eng.github.io/portfolio/llms-full.txt — усі 15 сторінок кейсів і рішень одним файлом, без навігації
