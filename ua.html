@@ -1266,8 +1266,8 @@
                 
                 <!-- HEADER -->
                 <div class="quiz-header" style="border-bottom: 3px double var(--text-ink); padding-bottom: 16px; margin-bottom: 22px; text-align: center;">
-                    <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: var(--text-muted);">Financial Impact Audit</span>
-                    <h2 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 900; margin: 8px 0 0; color: var(--text-ink);">Preliminary E-commerce Check</h2>
+                    <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: var(--text-muted);">Фінансовий аудит реклами</span>
+                    <h2 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 900; margin: 8px 0 0; color: var(--text-ink);">Попередня перевірка e-commerce</h2>
                 </div>
                 <div class="quiz-progress" aria-hidden="true">
                     <div class="quiz-progress-item active" id="quizProgress1"></div>
@@ -1277,133 +1277,133 @@
 
                 <!-- STEP 1 -->
                 <div class="quiz-step active" id="step1">
-                    <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 14px;">1. How this estimate works</h3>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 14px;">1. Як працює цей розрахунок</h3>
                     <div class="quiz-grid">
                         <div>
-                            <p style="font-size:1rem; margin-bottom:12px;">This calculator gives a preliminary PPC forecast based on your assumptions. It does not pull live ad account history.</p>
-                            <p style="font-size:1rem; margin-bottom:0;">You will get projected clicks, orders, CPA, ROAS, and target budget ranges.</p>
+                            <p style="font-size:1rem; margin-bottom:12px;">Калькулятор дає попередній прогноз PPC за вашими вхідними. Дані з рекламного акаунта він не підтягує.</p>
+                            <p style="font-size:1rem; margin-bottom:0;">На виході — прогноз кліків, замовлень, CPA, ROAS і діапазон бюджету під ціль.</p>
                         </div>
                         <aside class="quiz-note">
-                            <strong style="display:block; margin-bottom:8px;">Prepare before filling</strong>
-                            1) Monthly budget plan<br>
-                            2) Average order value (AOV)<br>
-                            3) Margin and max ad share<br>
-                            4) Historical CR/CPC if available
+                            <strong style="display:block; margin-bottom:8px;">Підготуйте перед заповненням</strong>
+                            1) План місячного бюджету<br>
+                            2) Середній чек (AOV)<br>
+                            3) Маржа й максимальна частка реклами<br>
+                            4) Історичні CR/CPC, якщо є
                         </aside>
                     </div>
                     <div class="quiz-actions">
-                        <button class="btn-editorial-primary" style="flex:1;" onclick="nextQuizStep(2)">Continue →</button>
+                        <button class="btn-editorial-primary" style="flex:1;" onclick="nextQuizStep(2)">Далі →</button>
                     </div>
                 </div>
 
                 <!-- STEP 2 -->
                 <div class="quiz-step" id="step2" style="display: none;">
-                    <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 8px;">2. Fill your assumptions</h3>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 8px;">2. Заповніть вхідні</h3>
                     <p style="font-family: var(--font-sans); font-size: 0.88rem; color: #111; margin-bottom: 10px; font-weight: 700;">
-                        2 minutes -> get realistic ad budget range and risk level.
+                        2 хвилини — і ви побачите реалістичний діапазон бюджету та рівень ризику.
                     </p>
                     <p style="font-family: var(--font-sans); font-size: 0.85rem; color: var(--text-muted); margin-bottom: 14px;">
-                        We prefilled a starter template. Just adjust values to your reality.
+                        Ми підставили стартовий шаблон. Скоригуйте значення під свою реальність.
                     </p>
                     <div class="quiz-grid">
                         <div>
                             <div class="editorial-input-group">
-                                <label>Monthly Sales Plan (USD)</label>
+                                <label>План продажів на місяць (USD)</label>
                                 <input type="number" id="calcSalesPlan" placeholder="500000">
-                                <span class="quiz-hint">Optional planning reference.</span>
+                                <span class="quiz-hint">Необовʼязковий орієнтир для планування.</span>
                             </div>
                             <div class="editorial-input-group">
-                                <label>Monthly Ad Budget (USD)</label>
+                                <label>Місячний бюджет на рекламу (USD)</label>
                                 <input type="number" id="calcBudget" placeholder="200000">
                             </div>
                             <div class="editorial-input-group">
-                                <label>Average CPC (USD)</label>
+                                <label>Середня ціна кліку (USD)</label>
                                 <input type="number" id="calcCpc" placeholder="6">
                             </div>
                             <div class="editorial-input-group">
-                                <label>Site Conversion Rate to Order (%)</label>
+                                <label>Конверсія сайту в замовлення (%)</label>
                                 <input type="number" id="calcCr" placeholder="1">
                             </div>
                             <div class="editorial-input-group">
-                                <label>Average Order Value (AOV, USD)</label>
+                                <label>Середній чек (AOV, USD)</label>
                                 <input type="number" id="calcAov" placeholder="2500">
                             </div>
                             <div class="editorial-input-group">
-                                <label>Gross Margin (%)</label>
+                                <label>Валова маржа (%)</label>
                                 <input type="number" id="calcMargin" placeholder="30">
                             </div>
                             <div class="editorial-input-group">
-                                <label>Max Ad Share from AOV (%)</label>
+                                <label>Максимальна частка реклами від AOV (%)</label>
                                 <input type="number" id="calcAdShare" placeholder="20">
                             </div>
                             <details style="margin-top: 8px;">
-                                <summary style="font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; cursor: pointer;">Advanced (optional)</summary>
+                                <summary style="font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; cursor: pointer;">Розширені (необовʼязково)</summary>
                                 <div class="editorial-input-group" style="margin-top: 10px;">
-                                    <label>Target Orders per Month (optional)</label>
+                                    <label>Цільова кількість замовлень на місяць (необовʼязково)</label>
                                     <input type="number" id="calcTargetOrders" placeholder="80">
                                 </div>
                                 <div class="editorial-input-group">
-                                    <label>Primary Niche / Product</label>
-                                    <input type="text" id="calcNiche" placeholder="e.g. Home goods">
+                                    <label>Основна ніша / продукт</label>
+                                    <input type="text" id="calcNiche" placeholder="напр. товари для дому">
                                 </div>
                                 <div class="editorial-input-group">
-                                    <label>Target Region</label>
-                                    <input type="text" id="calcRegion" placeholder="e.g. Ukraine">
+                                    <label>Цільовий регіон</label>
+                                    <input type="text" id="calcRegion" placeholder="напр. Україна">
                                 </div>
                             </details>
                         </div>
                         <aside class="quiz-note">
-                            <strong style="display:block; margin-bottom:8px;">What each field means</strong>
-                            Budget = how much you spend per month. CPC = average click cost. CR = how many clicks become orders. AOV = average order value. Margin + Ad Share = your safe ad spend limit.
-                            <div class="quiz-live-line" id="liveExplainPrimary">Start with budget + CPC, and I will estimate clicks in real time.</div>
-                            <div class="quiz-live-line" id="liveExplainSecondary">Then add CR and AOV to see projected orders, revenue, and ROAS logic.</div>
-                            <div class="quiz-health-chip" id="liveHealthChip">Health: pending</div>
-                            <div class="quiz-live-line" id="liveExplainStatus">Status: waiting for core inputs.</div>
-                            <div class="quiz-live-line" id="liveExplainNext">Next: enter core inputs to unlock recommendation.</div>
+                            <strong style="display:block; margin-bottom:8px;">Що означає кожне поле</strong>
+                            Бюджет — скільки витрачаєте на місяць. CPC — середня ціна кліку. CR — скільки кліків стають замовленнями. AOV — середній чек. Маржа + частка реклами — безпечна межа витрат на рекламу.
+                            <div class="quiz-live-line" id="liveExplainPrimary">Почніть з бюджету й CPC — кліки порахую одразу.</div>
+                            <div class="quiz-live-line" id="liveExplainSecondary">Додайте CR і AOV, щоб побачити прогноз замовлень, виручки й ROAS.</div>
+                            <div class="quiz-health-chip" id="liveHealthChip">Стан: очікує даних</div>
+                            <div class="quiz-live-line" id="liveExplainStatus">Статус: чекаю на ключові вхідні.</div>
+                            <div class="quiz-live-line" id="liveExplainNext">Далі: введіть ключові дані, щоб отримати рекомендацію.</div>
                             <div class="quiz-scenarios">
-                                <div class="quiz-scenario-item" id="scenarioConservative">Conservative: waiting for data.</div>
-                                <div class="quiz-scenario-item" id="scenarioBase">Base: waiting for data.</div>
-                                <div class="quiz-scenario-item" id="scenarioAggressive">Aggressive: waiting for data.</div>
+                                <div class="quiz-scenario-item" id="scenarioConservative">Обережний: чекаю на дані.</div>
+                                <div class="quiz-scenario-item" id="scenarioBase">Базовий: чекаю на дані.</div>
+                                <div class="quiz-scenario-item" id="scenarioAggressive">Агресивний: чекаю на дані.</div>
                             </div>
                         </aside>
                     </div>
                     <div class="quiz-actions">
-                        <button class="btn-editorial-secondary" type="button" onclick="applyTemplateValues()">Use Starter Template</button>
+                        <button class="btn-editorial-secondary" type="button" onclick="applyTemplateValues()">Підставити шаблон</button>
                         <button class="btn-editorial-secondary" onclick="prevQuizStep(1)">&larr; Назад</button>
-                        <button class="btn-editorial-primary" style="flex: 1;" onclick="nextQuizStep(3)">Continue →</button>
+                        <button class="btn-editorial-primary" style="flex: 1;" onclick="nextQuizStep(3)">Далі →</button>
                     </div>
                 </div>
 
                 <!-- STEP 3 -->
                 <div class="quiz-step" id="step3" style="display: none;">
-                    <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 16px;">3. Results and next step</h3>
-                    <p style="font-family: var(--font-sans); font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; line-height: 1.5;">Enter contacts and run estimate. You will receive GPT diagnosis + report by message.</p>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 16px;">3. Результат і наступний крок</h3>
+                    <p style="font-family: var(--font-sans); font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; line-height: 1.5;">Залиште контакти й запустіть розрахунок. Діагностику та звіт надішлю повідомленням.</p>
 
                     <div class="editorial-input-group">
-                        <label>Your Name</label>
+                        <label>Ваше імʼя</label>
                         <input type="text" id="calcName" placeholder="...">
                     </div>
                     <div class="editorial-input-group">
-                        <label>Phone / Email</label>
+                        <label>Телефон / Email</label>
                         <input type="text" id="calcContact" placeholder="...">
                     </div>
 
                     <div class="quiz-actions">
                         <button class="btn-editorial-secondary" onclick="prevQuizStep(2)">&larr; Назад</button>
-                        <button class="btn-editorial-primary" id="magicSubmitBtn" style="flex: 1;" onclick="submitEditorialQuiz()">Show My Plan →</button>
+                        <button class="btn-editorial-primary" id="magicSubmitBtn" style="flex: 1;" onclick="submitEditorialQuiz()">Показати план →</button>
                     </div>
-                    <p style="font-family: var(--font-sans); font-size: 0.78rem; color: var(--text-muted); margin-top: 8px;">No spam. Just practical numbers.</p>
+                    <p style="font-family: var(--font-sans); font-size: 0.78rem; color: var(--text-muted); margin-top: 8px;">Без спаму. Лише практичні цифри.</p>
 
                     <div id="step3Results" style="display:none; margin-top:18px;">
-                    <h3 style="font-family: var(--font-serif); font-size: 1.35rem; margin-bottom: 16px; text-align: center;">E-commerce Forecast</h3>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.35rem; margin-bottom: 16px; text-align: center;">Прогноз e-commerce</h3>
                     
                     <div style="border: 1px solid var(--text-ink); padding: 24px; background: #fff; margin-bottom: 24px;">
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Clicks</span>
-                            <span id="resClicks" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Кліки</span>
+                            <span id="resКліки" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Orders (Forecast)</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Замовлення (прогноз)</span>
                             <span id="resOrders" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
@@ -1411,49 +1411,49 @@
                             <span id="resCpa" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Revenue</span>
-                            <span id="resRevenue" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Виручка</span>
+                            <span id="resВиручка" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
                             <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">ROAS</span>
                             <span id="resRoas" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Gross Margin (USD)</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Валова маржа (USD)</span>
                             <span id="resGrossMargin" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Allowed Ad Spend</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Дозволений рекламний бюджет</span>
                             <span id="resAllowedSpend" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Allowable CPA</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Допустимий CPA</span>
                             <span id="resAllowableCpa" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Break-even ROAS</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Точка беззбитковості (ROAS)</span>
                             <span id="resBreakEvenRoas" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row" style="display: flex; justify-content: space-between; border-bottom: 1px dotted #ccc; padding-bottom: 8px; margin-bottom: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Budget for Target (CPC+CR)</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Бюджет під ціль (CPC+CR)</span>
                             <span id="resBudgetByCr" style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700;">-</span>
                         </div>
                         <div class="fm-row total" style="display: flex; justify-content: space-between; border-top: 2px solid var(--text-ink); padding-top: 12px;">
-                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Budget for Target (Allowable CPA)</span>
+                            <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700;">Бюджет під ціль (допустимий CPA)</span>
                             <span id="resBudgetByAllowableCpa" style="font-family: var(--font-serif); font-size: 1.4rem; font-weight: 900; color: var(--text-dark);">-</span>
                         </div>
                     </div>
 
                     <div style="border-top: 1px solid #ccc; padding-top: 24px;">
-                        <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700; color: var(--text-muted); margin-bottom: 12px; display: block;">Quick Summary</span>
+                        <span style="font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; font-weight: 700; color: var(--text-muted); margin-bottom: 12px; display: block;">Короткий підсумок</span>
                         <div id="assistantRecommendation" style="font-family: var(--font-serif); font-size: 1rem; line-height: 1.6; color: var(--text-ink);">
-                            <span style="color: var(--text-muted); font-style: italic;">Fill values and click Generate Report.</span>
+                            <span style="color: var(--text-muted); font-style: italic;">Заповніть дані й натисніть «Показати план».</span>
                         </div>
                     </div>
 
                     <div style="margin-top: 32px; text-align: center;">
-                        <p style="font-family: var(--font-sans); font-size: 0.8rem; color: var(--text-muted);">This brief has been sent to Iaroslav. You will be contacted within 24 hours.</p>
-                        <button class="btn-editorial-secondary" style="margin-top: 12px;" onclick="closeQuiz()">Close Window</button>
+                        <p style="font-family: var(--font-sans); font-size: 0.8rem; color: var(--text-muted);">Заявку надіслано Ярославу. Звʼяжемося протягом 24 годин.</p>
+                        <button class="btn-editorial-secondary" style="margin-top: 12px;" onclick="closeQuiz()">Закрити</button>
                     </div>
                     </div>
                 </div>
@@ -1516,7 +1516,7 @@
             document.getElementById('calcContact').value = '';
             const resultsWrap = document.getElementById('step3Results');
             if (resultsWrap) resultsWrap.style.display = 'none';
-            document.getElementById('assistantRecommendation').innerHTML = '<span style="color: var(--text-muted); font-style: italic;">Fill values and click Show My Plan.</span>';
+            document.getElementById('assistantRecommendation').innerHTML = '<span style="color: var(--text-muted); font-style: italic;">Заповніть дані й натисніть «Показати план».</span>';
 
             currentQuizStep = 1;
             updateQuizSteps();
@@ -1536,7 +1536,7 @@
             const resultsWrap = document.getElementById('step3Results');
             if (resultsWrap) resultsWrap.style.display = 'none';
             const btn = document.getElementById('magicSubmitBtn');
-            if (btn) { btn.disabled = false; btn.innerText = 'Show My Plan →'; }
+            if (btn) { btn.disabled = false; btn.innerText = 'Показати план →'; }
         }
 
         function applyTemplateValues() {
@@ -1647,40 +1647,40 @@
 
             const fmt = (v) => Math.round(v).toLocaleString();
             line1.textContent = (budget > 0 && cpc > 0)
-                ? `With budget ${fmt(budget)} USD and CPC ${cpc}, estimated traffic is ${fmt(clicks)} clicks.`
-                : 'Start with budget + CPC, and I will estimate clicks in real time.';
+                ? `Бюджет ${fmt(budget)} USD і CPC ${cpc} — це орієнтовно ${fmt(clicks)} кліків.`
+                : 'Почніть з бюджету й CPC — кліки порахую одразу.';
 
             line2.textContent = (crPct > 0 && aov > 0 && budget > 0 && cpc > 0)
-                ? `At CR ${crPct}% and AOV ${fmt(aov)} USD: ~${fmt(orders)} orders, revenue ~${fmt(revenue)} USD, ROAS ${roas.toFixed(2)}x.`
-                : 'Then add CR and AOV to see projected orders, revenue, and ROAS logic.';
+                ? `При CR ${crPct}% і AOV ${fmt(aov)} USD: ~${fmt(orders)} замовлень, виручка ~${fmt(revenue)} USD, ROAS ${roas.toFixed(2)}x.`
+                : 'Додайте CR і AOV, щоб побачити прогноз замовлень, виручки й ROAS.';
 
             if (!marginPct || !adSharePct) {
-                line3.textContent = 'Status: add margin and ad share to check if the model is economically safe.';
-                line4.textContent = 'Next: fill Margin and Max Ad Share to get a practical recommendation.';
+                line3.textContent = 'Статус: додайте маржу й частку реклами, щоб перевірити економіку моделі.';
+                line4.textContent = 'Далі: заповніть маржу й максимальну частку реклами для рекомендації.';
                 healthChip.className = 'quiz-health-chip';
-                healthChip.textContent = 'Health: pending';
-                scnConservative.textContent = 'Conservative: waiting for full core inputs.';
-                scnBase.textContent = 'Base: waiting for full core inputs.';
-                scnAggressive.textContent = 'Aggressive: waiting for full core inputs.';
+                healthChip.textContent = 'Стан: очікує даних';
+                scnConservative.textContent = 'Обережний: чекаю на всі ключові дані.';
+                scnBase.textContent = 'Базовий: чекаю на всі ключові дані.';
+                scnAggressive.textContent = 'Агресивний: чекаю на всі ключові дані.';
                 return;
             }
             const safe = maxAdFromAov <= grossPerOrder;
             const moderateRisk = safe && roas > 0 && roas < 2;
             if (!safe) {
                 healthChip.className = 'quiz-health-chip health-risk';
-                healthChip.textContent = 'Health: high risk';
-                line3.textContent = `Status: risky baseline. Max ad spend per order ${fmt(maxAdFromAov)} USD is above gross margin ${fmt(grossPerOrder)} USD.`;
-                line4.textContent = 'Next: reduce ad share or increase margin/AOV before scaling budget.';
+                healthChip.textContent = 'Стан: високий ризик';
+                line3.textContent = `Статус: ризикова база. Частка реклами на замовлення ${fmt(maxAdFromAov)} USD перевищує валову маржу ${fmt(grossPerOrder)} USD.`;
+                line4.textContent = 'Далі: зменште частку реклами або підвищте маржу/AOV, перш ніж масштабувати бюджет.';
             } else if (moderateRisk) {
                 healthChip.className = 'quiz-health-chip health-warn';
-                healthChip.textContent = 'Health: watch closely';
-                line3.textContent = `Status: feasible but fragile. Unit economics pass, but projected ROAS ${roas.toFixed(2)}x is still thin.`;
-                line4.textContent = 'Next: improve CR or lower CPC first, then increase budget gradually.';
+                healthChip.textContent = 'Стан: під наглядом';
+                line3.textContent = `Статус: робоча, але крихка модель. Юніт-економіка сходиться, але ROAS ${roas.toFixed(2)}x поки тонкий.`;
+                line4.textContent = 'Далі: спершу підніміть CR або знизьте CPC, потім поступово збільшуйте бюджет.';
             } else {
                 healthChip.className = 'quiz-health-chip health-good';
-                healthChip.textContent = 'Health: feasible';
-                line3.textContent = `Status: feasible baseline. Max ad spend per order ~${fmt(maxAdFromAov)} USD is within gross margin ${fmt(grossPerOrder)} USD.`;
-                line4.textContent = 'Next: run controlled scaling and watch CR stability by traffic source.';
+                healthChip.textContent = 'Стан: робоча модель';
+                line3.textContent = `Статус: робоча база. Частка реклами на замовлення ~${fmt(maxAdFromAov)} USD у межах валової маржі ${fmt(grossPerOrder)} USD.`;
+                line4.textContent = 'Далі: контрольоване масштабування й стеження за стабільністю CR по джерелах трафіку.';
             }
 
             if (budget > 0 && cpc > 0 && crPct > 0 && aov > 0) {
@@ -1691,15 +1691,15 @@
                     const sorders = sclicks * (scr / 100);
                     const srev = sorders * aov;
                     const sroas = srev / budget;
-                    return `${label}: ~${fmt(sorders)} orders, ROAS ${sroas.toFixed(2)}x`;
+                    return `${label}: ~${fmt(sorders)} замовлень, ROAS ${sroas.toFixed(2)}x`;
                 };
-                scnConservative.textContent = scenario(1.2, 0.85, 'Conservative');
-                scnBase.textContent = scenario(1.0, 1.0, 'Base');
-                scnAggressive.textContent = scenario(0.9, 1.2, 'Aggressive');
+                scnConservative.textContent = scenario(1.2, 0.85, 'Обережний');
+                scnBase.textContent = scenario(1.0, 1.0, 'Базовий');
+                scnAggressive.textContent = scenario(0.9, 1.2, 'Агресивний');
             } else {
-                scnConservative.textContent = 'Conservative: add Budget, CPC, CR, AOV.';
-                scnBase.textContent = 'Base: add Budget, CPC, CR, AOV.';
-                scnAggressive.textContent = 'Aggressive: add Budget, CPC, CR, AOV.';
+                scnConservative.textContent = 'Обережний: додайте бюджет, CPC, CR, AOV.';
+                scnBase.textContent = 'Базовий: додайте бюджет, CPC, CR, AOV.';
+                scnAggressive.textContent = 'Агресивний: додайте бюджет, CPC, CR, AOV.';
             }
         }
 
@@ -1715,12 +1715,12 @@
             const contact = document.getElementById('calcContact').value.trim();
 
             if (!name || !contact) {
-                alert('Please enter your name and phone/email to proceed.');
+                alert('Вкажіть імʼя та телефон/email, щоб продовжити.');
                 return;
             }
 
             btn.disabled = true;
-            btn.innerText = 'Calculating...';
+            btn.innerText = 'Рахую…';
 
             // 1. Math Calculation
             const budget = parseFloat(document.getElementById('calcBudget').value) || 0;
@@ -1732,9 +1732,9 @@
             const targetOrders = parseFloat(document.getElementById('calcTargetOrders').value) || 0;
 
             if (!budget || !cpc || !crPct || !aov || !marginPct || !adSharePct) {
-                alert('Please fill: Budget, CPC, CR, AOV, Margin, and Ad Share.');
+                alert('Заповніть: бюджет, CPC, CR, AOV, маржу й частку реклами.');
                 btn.disabled = false;
-                btn.innerText = 'Show My Plan →';
+                btn.innerText = 'Показати план →';
                 return;
             }
 
@@ -1752,10 +1752,10 @@
             const budgetByAllowableCpa = targetOrders > 0 ? (targetOrders * allowableCpa) : 0;
 
             const fmt = (v) => Math.round(v).toLocaleString();
-            document.getElementById('resClicks').innerText = fmt(clicks);
+            document.getElementById('resКліки').innerText = fmt(clicks);
             document.getElementById('resOrders').innerText = fmt(orders);
             document.getElementById('resCpa').innerText = fmt(cpa) + ' USD';
-            document.getElementById('resRevenue').innerText = fmt(revenue) + ' USD';
+            document.getElementById('resВиручка').innerText = fmt(revenue) + ' USD';
             document.getElementById('resRoas').innerText = roas.toFixed(2) + 'x';
             document.getElementById('resGrossMargin').innerText = fmt(grossMarginUsd) + ' USD';
             document.getElementById('resAllowedSpend').innerText = fmt(allowedAdSpend) + ' USD';
@@ -1780,18 +1780,18 @@
                 'Niche: ' + niche,
                 'Region: ' + region,
                 'Model: ' + calcModel.toUpperCase(),
-                'Budget (USD): ' + budget,
+                'Бюджет (USD): ' + budget,
                 '',
                 '=== FORECAST ===',
-                'Clicks: ' + fmt(clicks),
+                'Кліки: ' + fmt(clicks),
                 'Orders: ' + fmt(orders),
                 'CPA: ' + fmt(cpa),
-                'Revenue: ' + fmt(revenue),
+                'Виручка: ' + fmt(revenue),
                 'ROAS: ' + roas.toFixed(2) + 'x',
-                'Allowable CPA: ' + fmt(allowableCpa),
-                'Break-even ROAS: ' + breakEvenRoas.toFixed(2) + 'x',
-                'Budget for Target (CPC+CR): ' + (targetOrders > 0 ? fmt(budgetByCr) : 'n/a'),
-                'Budget for Target (Allowable CPA): ' + (targetOrders > 0 ? fmt(budgetByAllowableCpa) : 'n/a')
+                'Допустимий CPA: ' + fmt(allowableCpa),
+                'Точка беззбитковості (ROAS): ' + breakEvenRoas.toFixed(2) + 'x',
+                'Бюджет під ціль (CPC+CR): ' + (targetOrders > 0 ? fmt(budgetByCr) : 'n/a'),
+                'Бюджет під ціль (допустимий CPA): ' + (targetOrders > 0 ? fmt(budgetByAllowableCpa) : 'n/a')
             ].join('\n');
 
             fetch('https://api.web3forms.com/submit', {
@@ -1799,7 +1799,7 @@
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                 body: JSON.stringify({
                     access_key: '024929c9-3c2f-471f-8ec3-bd5cbaf34070',
-                    subject: 'Financial Impact Audit 🎯 ' + name + ' — ' + niche,
+                    subject: 'Фінансовий аудит реклами 🎯 ' + name + ' — ' + niche,
                     from_name: 'Financial Impact Model',
                     message: message
                 })
@@ -1811,9 +1811,9 @@
                 'niche': niche
             });
 
-            const summary = `Forecast: ${fmt(orders)} orders, ROAS ${roas.toFixed(2)}x. ` +
-                `Break-even ROAS ${breakEvenRoas.toFixed(2)}x. ` +
-                `Focus first on ${roas < breakEvenRoas ? 'improving CR / lowering CPC' : 'careful scaling with control'}.`;
+            const summary = `Прогноз: ${fmt(orders)} замовлень, ROAS ${roas.toFixed(2)}x. ` +
+                `Точка беззбитковості (ROAS) ${breakEvenRoas.toFixed(2)}x. ` +
+                `Спершу — ${roas < breakEvenRoas ? 'підняти CR / знизити CPC' : 'контрольоване масштабування'}.`;
             document.getElementById('assistantRecommendation').innerText = summary;
         }
 
@@ -1822,16 +1822,16 @@
             const recBox = document.getElementById('assistantRecommendation');
             
             if (!endpoint) {
-                recBox.innerHTML = '<p><em>GPT backend pending deployment.</em> Current ROAS is <strong>' + calc.roas.toFixed(2) + 'x</strong>, break-even is <strong>' + calc.breakEvenRoas.toFixed(2) + 'x</strong>. If ROAS is below break-even, this plan is not sustainable without better CR/CPC.</p>';
+                recBox.innerHTML = '<p><em>GPT-бекенд ще не підключений.</em> Поточний ROAS — <strong>' + calc.roas.toFixed(2) + 'x</strong>, точка беззбитковості — <strong>' + calc.breakEvenRoas.toFixed(2) + 'x</strong>. Якщо ROAS нижчий за точку беззбитковості, план не витримає без кращого CR/CPC.</p>';
                 return;
             }
 
             try {
                 const aiMessage = `Analyze this ecommerce PPC model in 2 short sentences.
                 Budget: ${Math.round(calc.budget)} UAH.
-                Clicks: ${Math.round(calc.clicks)}, Orders: ${Math.round(calc.orders)}, CPA: ${Math.round(calc.cpa)} UAH.
-                Revenue: ${Math.round(calc.revenue)} UAH, ROAS: ${calc.roas.toFixed(2)}x.
-                Allowable CPA: ${Math.round(calc.allowableCpa)} UAH, Break-even ROAS: ${calc.breakEvenRoas.toFixed(2)}x.
+                Кліки: ${Math.round(calc.clicks)}, Orders: ${Math.round(calc.orders)}, CPA: ${Math.round(calc.cpa)} UAH.
+                Виручка: ${Math.round(calc.revenue)} UAH, ROAS: ${calc.roas.toFixed(2)}x.
+                Допустимий CPA: ${Math.round(calc.allowableCpa)} UAH, Точка беззбитковості (ROAS): ${calc.breakEvenRoas.toFixed(2)}x.
                 If target orders provided (${Math.round(calc.targetOrders)}), compare budgetByCr=${Math.round(calc.budgetByCr)} and budgetByAllowableCpa=${Math.round(calc.budgetByAllowableCpa)}.
                 Give one main risk and one next action.`;
 
@@ -1850,7 +1850,7 @@
                 recBox.innerHTML = '<p>' + data.answer + '</p>';
             } catch (err) {
                 console.warn('GPT error', err);
-                recBox.innerHTML = '<p>Quick diagnosis: compare your <strong>ROAS</strong> with <strong>break-even ROAS</strong>. If actual ROAS is lower, fix conversion rate and product economics first, then scale budget.</p>';
+                recBox.innerHTML = '<p>Швидка діагностика: порівняйте <strong>ROAS</strong> з <strong>точкою беззбитковості</strong>. Якщо фактичний ROAS нижчий, спершу виправте конверсію й економіку товару, а потім масштабуйте бюджет.</p>';
             }
         }
     </script>
@@ -1954,7 +1954,7 @@
             const el = e.target.closest('a');
             if (!el) return;
 
-            // Track Messenger Clicks
+            // Track Messenger Кліки
             if (el.href.includes('t.me/')) {
                 gta('click_messenger', { 'platform': 'telegram', 'location': el.closest('.footer') ? 'footer' : 'content' });
             } else if (el.href.includes('wa.me/')) {
