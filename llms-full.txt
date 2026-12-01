@@ -1064,7 +1064,7 @@ Relevance володіє даними від 300+ клієнтів. Жоден �
 - конкуренція кампаній між собою 
 
 Термін 3–5 робочих днів 
-Результат документ із проблемами за впливом на прибуток, розрахунками та планом на 30 / 60 / 90 днів 
+Результат PDF-звіт: одна сторінка висновків, таблиця знахідок із пріоритетом і оцінкою впливу на прибуток, план на 30 / 60 / 90 днів 
 
 02 
 ## Трекінг і аналітика
@@ -1079,7 +1079,7 @@ Relevance володіє даними від 300+ клієнтів. Жоден �
 - дашборд у Looker Studio для власника бізнесу 
 
 Термін 5–7 робочих днів 
-Результат трекінг, перевірений на реальних замовленнях, і дашборд, який не треба збирати руками 
+Результат карта подій у GA4/GTM і перевірка на реальних замовленнях; за потреби — односторінковий дашборд у Looker Studio: витрати, конверсії, CPA/ROAS по кампаніях 
 
 03 
 ## Ведення кампаній
@@ -1094,7 +1094,7 @@ Relevance володіє даними від 300+ клієнтів. Жоден �
 - щомісячна звітність бізнес-метриками: ROAS, CPA, виручка 
 
 Термін місячний цикл, від 20 годин на місяць 
-Результат керований акаунт і зрозуміла модель масштабування: що можна розширювати, а де зростання шкодить економіці 
+Результат щомісячний звіт (витрати, конверсії, CPA/ROAS, що змінили і чому) + план на наступний місяць; модель масштабування: що розширювати, а де зростання шкодить економіці 
 
 04 
 ## Автоматизація
@@ -1109,7 +1109,7 @@ Relevance володіє даними від 300+ клієнтів. Жоден �
 - LLM-пайплайни: аудит GTM/GA4, підготовка звітів 
 
 Термін залежить від задачі 
-Результат рішення, яке працює без вас: алерти приходять самі, звіти збираються за розкладом 
+Результат скрипт або пайплайн у вашому акаунті + коротка інструкція; алерти приходять у Telegram або на пошту за розкладом 
 
 ## Як проходить робота
 
@@ -1446,7 +1446,7 @@ What is included
 - cannibalization between campaigns 
 
 Timeline 3–5 business days 
-Deliverable a document with issues ranked by profit impact, calculations, and a 30 / 60 / 90 day plan 
+Deliverable PDF report: one page of conclusions, findings table with priority and profit impact, and a 30 / 60 / 90 day plan 
 
 02 
 ## Tracking and analytics
@@ -1461,7 +1461,7 @@ What is included
 - Looker Studio dashboard for the business owner 
 
 Timeline 5–7 business days 
-Deliverable tracking verified against real orders, plus a dashboard that does not have to be assembled by hand 
+Deliverable event map in GA4/GTM verified against real orders; optionally a one-page Looker Studio dashboard: spend, conversions, CPA/ROAS by campaign 
 
 03 
 ## Campaign management
@@ -1476,7 +1476,7 @@ What is included
 - monthly reporting in business metrics: ROAS, CPA, revenue 
 
 Timeline monthly cycle, from 20 hours per month 
-Deliverable a managed account and a clear scaling model: what can be expanded and where growth hurts economics 
+Deliverable monthly report (spend, conversions, CPA/ROAS, what changed and why) plus next-month plan; a scaling model: what to expand and where growth hurts economics 
 
 04 
 ## Automation
@@ -1491,7 +1491,7 @@ What is included
 - LLM pipelines: GTM/GA4 audit, report drafting 
 
 Timeline depends on the task 
-Deliverable a solution that runs without you: alerts arrive on their own, reports build on schedule 
+Deliverable a script or pipeline in your account plus a short how-to; alerts arrive in Telegram or email on schedule 
 
 ## How the work goes
 
