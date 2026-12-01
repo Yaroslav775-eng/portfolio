@@ -60,12 +60,42 @@
             .report-title { font-size: 2.5rem; }
             .shield-layer { padding: 24px; }
         }
-    </style>
+    
+    /* ── services page ─────────────────────────────────────────── */
+    .svc { border-top: 2px solid #111; padding-top: 26px; margin: 44px 0 0; }
+    .svc-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 10px; }
+    .svc-num { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; letter-spacing: .14em; color: #999; }
+    .report-body .svc h2 { font-size: 1.65rem; margin: 0; line-height: 1.2; }
+    .report-body .svc-lead { font-size: 1rem; line-height: 1.55; color: #444; margin: 0 0 14px; }
+    .svc-list { font-family: var(--font-sans); font-size: .95rem; line-height: 1.5; margin: 0 0 18px; padding-left: 20px; color: #222; }
+    .svc-list li { margin-bottom: 5px; }
+    .svc-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; margin: 0; font-family: var(--font-sans); }
+    .svc-meta div { border-left: 3px solid #111; padding-left: 12px; }
+    .svc-meta dt { font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: #888; margin-bottom: 4px; }
+    .svc-meta dd { margin: 0; font-size: .92rem; line-height: 1.45; color: #111; }
+    .report-body .svc-label { font-family: var(--font-sans); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: #888; margin: 0 0 8px; }
+    .report-body h2.plain { font-size: 1.65rem; margin: 56px 0 16px; }
+    .steps { list-style: none; padding: 0; margin: 0; font-family: var(--font-sans); }
+    .steps li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #e3e3e3; font-size: .98rem; line-height: 1.5; }
+    .steps .n { font-size: .72rem; font-weight: 600; color: #999; letter-spacing: .1em; min-width: 22px; padding-top: 3px; }
+    .faq-item { border-bottom: 1px solid #e3e3e3; padding: 16px 0; }
+    .report-body .faq-item .q { font-family: var(--font-sans); font-weight: 600; font-size: 1rem; margin: 0 0 6px; color: #111; }
+    .report-body .faq-item .a { font-family: var(--font-sans); font-size: .95rem; line-height: 1.55; color: #444; margin: 0; }
+    .report-body .notfor { font-family: var(--font-sans); font-size: .95rem; line-height: 1.55; color: #444; background: #f6f4ef; border-left: 3px solid #111; padding: 16px 18px; margin: 0; }
+
+    .report-cta a { color: #fff; text-decoration: none; font-family: var(--font-sans); font-weight: 600; font-size: 1rem; border-bottom: 1px solid rgba(255,255,255,.45); padding-bottom: 2px; }
+    .report-cta a:hover { border-bottom-color: #fff; }
+    .report-cta p { margin: 0 0 14px; }
+    .report-cta p:last-child { margin-bottom: 0; }
+    @media (max-width: 640px) { .svc-meta { grid-template-columns: 1fr; } }
+</style>
 </head>
+
 <body>
     <nav class="report-nav">
         <div class="container">
             <a href="../" class="back-link">← Portfolio</a>
+            <a href="ua-services.html" class="back-link">Українською ↗</a>
             <a href="https://t.me/Yaroslav797" target="_blank" class="back-link" style="color: var(--accent-brand);">Telegram ↗</a>
         </div>
     </nav>
@@ -74,60 +104,97 @@
         <header class="report-header">
             <span class="report-category">Services</span>
             <h1 class="report-title">Services: from audit to running Google Ads</h1>
-            <div class="ai-summary"><strong>Short version:</strong> Short version: four tracks — account audit, GA4/GTM tracking, campaign management and automation. I work with e-commerce and B2B lead generation personally, 5–10 accounts at a time. Pricing depends on the account scope and is agreed after a short brief.</div>
+            <div class="ai-summary"><strong>Short version:</strong> Four tracks: account audit, GA4/GTM tracking, campaign management and automation. I work with e-commerce and B2B lead generation personally, 5–10 accounts at a time. Pricing depends on the account scope and is agreed after a short brief.</div>
         </header>
 
         <div class="report-body">
 
-            <h2>Google Ads audit</h2>
-            <p>The account is running but ROAS or CPA does not match the unit economics. You need to see where money leaks before increasing budget.</p>
-            <p><strong>What is included:</strong></p>
-            <ul><li>campaign structure and budget allocation logic</li><li>keywords, match types, negative keywords</li><li>bids and bidding strategies</li><li>feeds, Merchant Center, Custom Labels</li><li>event tracking and GA4 data quality</li><li>cannibalization between campaigns</li></ul>
-            <p><strong>Timeline:</strong> 3–5 business days</p>
-            <p><strong>Deliverable:</strong> A document with issues ranked by impact, calculations, and a 30 / 60 / 90 day plan.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">01</span><h2>Google Ads audit</h2></div>
+                <p class="svc-lead">The account runs but ROAS or CPA does not match the unit economics. You need to see where money leaks before increasing budget.</p>
+                <p class="svc-label">What is included</p>
+                <ul class="svc-list"><li>campaign structure and budget allocation logic</li><li>keywords, match types, negative keywords</li><li>bids and bidding strategies</li><li>feeds, Merchant Center, Custom Labels</li><li>event tracking and GA4 data quality</li><li>cannibalization between campaigns</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Timeline</dt><dd>3–5 business days</dd></div>
+                    <div><dt>Deliverable</dt><dd>a document with issues ranked by profit impact, calculations, and a 30 / 60 / 90 day plan</dd></div>
+                </dl>
+            </section>
 
-            <h2>Tracking and analytics</h2>
-            <p>Ads run, but it is unclear which campaigns bring orders: events are missing, conversions are duplicated, CRM and Google Ads live apart.</p>
-            <p><strong>What is included:</strong></p>
-            <ul><li>GA4 and GTM: events, micro-conversions, e-commerce tracking</li><li>offline conversions and CRM feedback loop</li><li>data quality checks: duplicates, gaps, self-referrals</li><li>Looker Studio dashboard for the business owner</li></ul>
-            <p><strong>Timeline:</strong> 5–7 business days</p>
-            <p><strong>Deliverable:</strong> Tracking verified against real orders, plus a dashboard that does not have to be assembled by hand.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">02</span><h2>Tracking and analytics</h2></div>
+                <p class="svc-lead">Ads run, but it is unclear which campaigns bring orders: events are missing, conversions are duplicated, CRM and Google Ads live apart.</p>
+                <p class="svc-label">What is included</p>
+                <ul class="svc-list"><li>GA4 and GTM: events, micro-conversions, e-commerce tracking</li><li>offline conversions and CRM feedback loop</li><li>data quality checks: duplicates, gaps, self-referrals</li><li>Looker Studio dashboard for the business owner</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Timeline</dt><dd>5–7 business days</dd></div>
+                    <div><dt>Deliverable</dt><dd>tracking verified against real orders, plus a dashboard that does not have to be assembled by hand</dd></div>
+                </dl>
+            </section>
 
-            <h2>Campaign management</h2>
-            <p>You need someone accountable for the result, not for a click report.</p>
-            <p><strong>What is included:</strong></p>
-            <ul><li>Search, Shopping, Performance Max, DSA</li><li>product and bid prioritization by margin</li><li>tests and cannibalization control between campaigns</li><li>monthly reporting in business metrics: ROAS, CPA, revenue</li></ul>
-            <p><strong>Timeline:</strong> monthly cycle, from 20 hours per month</p>
-            <p><strong>Deliverable:</strong> A managed account and a clear scaling model: what can be expanded and where growth hurts economics.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">03</span><h2>Campaign management</h2></div>
+                <p class="svc-lead">You need someone accountable for the result, not for a click report.</p>
+                <p class="svc-label">What is included</p>
+                <ul class="svc-list"><li>Search, Shopping, Performance Max, DSA</li><li>product and bid prioritization by margin</li><li>tests and cannibalization control between campaigns</li><li>monthly reporting in business metrics: ROAS, CPA, revenue</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Timeline</dt><dd>monthly cycle, from 20 hours per month</dd></div>
+                    <div><dt>Deliverable</dt><dd>a managed account and a clear scaling model: what can be expanded and where growth hurts economics</dd></div>
+                </dl>
+            </section>
 
-            <h2>Automation</h2>
-            <p>Routine eats time: reports are built by hand, budget is watched manually, some data cannot be pulled through the API.</p>
-            <p><strong>What is included:</strong></p>
-            <ul><li>Google Ads Scripts: reports, budget control, alerts</li><li>Python + API: exports, reconciliations, search term analysis</li><li>browser automation where no API exists</li><li>LLM pipelines: GTM/GA4 audit, report drafting</li></ul>
-            <p><strong>Timeline:</strong> depends on the task</p>
-            <p><strong>Deliverable:</strong> A solution that runs without you: alerts arrive on their own, reports build on schedule.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">04</span><h2>Automation</h2></div>
+                <p class="svc-lead">Routine eats time: reports are built by hand, budget is watched manually, some data cannot be pulled through the API.</p>
+                <p class="svc-label">What is included</p>
+                <ul class="svc-list"><li>Google Ads Scripts: reports, budget control, alerts</li><li>Python + API: exports, reconciliations, search term analysis</li><li>browser automation where no API exists</li><li>LLM pipelines: GTM/GA4 audit, report drafting</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Timeline</dt><dd>depends on the task</dd></div>
+                    <div><dt>Deliverable</dt><dd>a solution that runs without you: alerts arrive on their own, reports build on schedule</dd></div>
+                </dl>
+            </section>
 
-            <h2>How the work goes</h2>
-            <ol><li><strong>Brief, 15 minutes.</strong> Goals, unit economics, current metrics, what has already been tried.</li><li><strong>Read-only access.</strong> Google Ads, GA4, Merchant Center — I look at data and change nothing.</li><li><strong>Diagnostics.</strong> Structure, keywords, bids, feeds, tracking, campaign cannibalization.</li><li><strong>Prioritized plan.</strong> What gives the biggest effect for the least time, with calculations.</li><li><strong>Implementation and report.</strong> I do it or hand over to your team; then metrics over time.</li></ol>
+            <h2 class="plain">How the work goes</h2>
+            <ol class="steps"><li><span class="n">01</span><span><strong>Brief, 15 minutes.</strong> Goals, unit economics, current metrics, what has already been tried.</span></li><li><span class="n">02</span><span><strong>Read-only access.</strong> Google Ads, GA4, Merchant Center — I look at data and change nothing.</span></li><li><span class="n">03</span><span><strong>Diagnostics.</strong> Structure, keywords, bids, feeds, tracking, campaign cannibalization.</span></li><li><span class="n">04</span><span><strong>Prioritized plan.</strong> What gives the biggest effect for the least time, with calculations.</span></li><li><span class="n">05</span><span><strong>Implementation and report.</strong> I do it or hand over to your team; then metrics over time.</span></li></ol>
 
-            <h2>What I do not take</h2>
-            <p>iGaming, nutra, arbitrage and grey verticals — different economics and different methods. If that is the experience you need, I am not the best fit.</p>
+            <h2 class="plain">What I do not take</h2>
+            <p class="notfor">iGaming, nutra, arbitrage and grey verticals — different economics and different methods. If that is the experience you need, I am not the best fit.</p>
 
-            <h2>Frequently asked</h2>
+            <h2 class="plain">Frequently asked</h2>
 
-            <p><strong>How much does it cost?</strong><br>It depends on the number of campaigns, markets and how much has to be done manually. After a short brief I quote a fixed price for the scope — no "starting from" and no surprise add-ons.</p>
+            <div class="faq-item">
+                <p class="q">How much does it cost?</p>
+                <p class="a">It depends on the number of campaigns, markets and how much has to be done manually. After a short brief I quote a fixed price for the scope.</p>
+            </div>
 
-            <p><strong>How long does an audit take?</strong><br>Three to five business days once access is in place. Multiple accounts or markets take longer; we agree on the timeline before the start.</p>
+            <div class="faq-item">
+                <p class="q">How long does an audit take?</p>
+                <p class="a">Three to five business days once access is in place. Multiple accounts or markets take longer; we agree on the timeline before the start.</p>
+            </div>
 
-            <p><strong>What exactly do I get?</strong><br>A document: issues ranked by profit impact, calculations, and a 30 / 60 / 90 day action plan. No generic advice — every item comes with numbers and a priority.</p>
+            <div class="faq-item">
+                <p class="q">What exactly do I get?</p>
+                <p class="a">A document: issues ranked by profit impact, calculations, and a 30 / 60 / 90 day action plan. Every item comes with numbers and a priority.</p>
+            </div>
 
-            <p><strong>Do you need access to my ad account?</strong><br>For an audit, read-only access is enough. For management, edit access is needed — but the account stays yours and you see every change in the history.</p>
+            <div class="faq-item">
+                <p class="q">Do you need access to my ad account?</p>
+                <p class="a">For an audit, read-only access is enough. For management, edit access is needed; the account stays yours and every change is visible in the history.</p>
+            </div>
 
-            <p><strong>Which niches do you work with?</strong><br>E-commerce (Shopping, PMax, Merchant Center), B2B lead generation and local services. I do not take iGaming, nutra or arbitrage — different economics.</p>
+            <div class="faq-item">
+                <p class="q">Which niches do you work with?</p>
+                <p class="a">E-commerce (Shopping, PMax, Merchant Center), B2B lead generation and local services. I do not take iGaming, nutra or arbitrage.</p>
+            </div>
 
-            <p><strong>Who actually does the work?</strong><br>I do. I run 5–10 accounts at a time, with no handover to juniors or subcontractors.</p>
+            <div class="faq-item">
+                <p class="q">Who actually does the work?</p>
+                <p class="a">I do. I run 5–10 accounts at a time, with no handover to juniors or subcontractors.</p>
+            </div>
 
-            <p><strong>How do we start?</strong><br>Message me on Telegram or leave your contact in the calculator on the portfolio — I reply within 24 hours.</p>
+            <div class="faq-item">
+                <p class="q">How do we start?</p>
+                <p class="a">Message me on Telegram or leave your contact in the calculator on the portfolio — I reply within 24 hours.</p>
+            </div>
 
         </div>
 
@@ -142,7 +209,7 @@
  "@context": "https://schema.org",
  "@type": "Service",
  "name": "Services: from audit to running Google Ads",
- "serviceType": "Google Ads management, audit, tracking and automation",
+ "serviceType": "Google Ads audit, management, tracking and automation",
  "description": "Google Ads audit, GA4/GTM tracking setup, campaign management and reporting automation. E-commerce and B2B lead generation, hands-on work with no handover to juniors.",
  "provider": {
   "@type": "Person",
@@ -167,19 +234,19 @@
  "inLanguage": "en"
 }
 </script>
-
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "inLanguage": "en",
+ "url": "https://yaroslav775-eng.github.io/portfolio/solutions/services.html",
  "mainEntity": [
   {
    "@type": "Question",
    "name": "How much does it cost?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It depends on the number of campaigns, markets and how much has to be done manually. After a short brief I quote a fixed price for the scope — no \"starting from\" and no surprise add-ons."
+    "text": "It depends on the number of campaigns, markets and how much has to be done manually. After a short brief I quote a fixed price for the scope."
    }
   },
   {
@@ -195,7 +262,7 @@
    "name": "What exactly do I get?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "A document: issues ranked by profit impact, calculations, and a 30 / 60 / 90 day action plan. No generic advice — every item comes with numbers and a priority."
+    "text": "A document: issues ranked by profit impact, calculations, and a 30 / 60 / 90 day action plan. Every item comes with numbers and a priority."
    }
   },
   {
@@ -203,7 +270,7 @@
    "name": "Do you need access to my ad account?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "For an audit, read-only access is enough. For management, edit access is needed — but the account stays yours and you see every change in the history."
+    "text": "For an audit, read-only access is enough. For management, edit access is needed; the account stays yours and every change is visible in the history."
    }
   },
   {
@@ -211,7 +278,7 @@
    "name": "Which niches do you work with?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "E-commerce (Shopping, PMax, Merchant Center), B2B lead generation and local services. I do not take iGaming, nutra or arbitrage — different economics."
+    "text": "E-commerce (Shopping, PMax, Merchant Center), B2B lead generation and local services. I do not take iGaming, nutra or arbitrage."
    }
   },
   {
@@ -230,11 +297,9 @@
     "text": "Message me on Telegram or leave your contact in the calculator on the portfolio — I reply within 24 hours."
    }
   }
- ],
- "url": "https://yaroslav775-eng.github.io/portfolio/solutions/services.html"
+ ]
 }
 </script>
-
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -255,6 +320,5 @@
  ]
 }
 </script>
-
 </body>
 </html>

@@ -60,12 +60,42 @@
             .report-title { font-size: 2.5rem; }
             .shield-layer { padding: 24px; }
         }
-    </style>
+    
+    /* ── services page ─────────────────────────────────────────── */
+    .svc { border-top: 2px solid #111; padding-top: 26px; margin: 44px 0 0; }
+    .svc-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 10px; }
+    .svc-num { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; letter-spacing: .14em; color: #999; }
+    .report-body .svc h2 { font-size: 1.65rem; margin: 0; line-height: 1.2; }
+    .report-body .svc-lead { font-size: 1rem; line-height: 1.55; color: #444; margin: 0 0 14px; }
+    .svc-list { font-family: var(--font-sans); font-size: .95rem; line-height: 1.5; margin: 0 0 18px; padding-left: 20px; color: #222; }
+    .svc-list li { margin-bottom: 5px; }
+    .svc-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; margin: 0; font-family: var(--font-sans); }
+    .svc-meta div { border-left: 3px solid #111; padding-left: 12px; }
+    .svc-meta dt { font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: #888; margin-bottom: 4px; }
+    .svc-meta dd { margin: 0; font-size: .92rem; line-height: 1.45; color: #111; }
+    .report-body .svc-label { font-family: var(--font-sans); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: #888; margin: 0 0 8px; }
+    .report-body h2.plain { font-size: 1.65rem; margin: 56px 0 16px; }
+    .steps { list-style: none; padding: 0; margin: 0; font-family: var(--font-sans); }
+    .steps li { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #e3e3e3; font-size: .98rem; line-height: 1.5; }
+    .steps .n { font-size: .72rem; font-weight: 600; color: #999; letter-spacing: .1em; min-width: 22px; padding-top: 3px; }
+    .faq-item { border-bottom: 1px solid #e3e3e3; padding: 16px 0; }
+    .report-body .faq-item .q { font-family: var(--font-sans); font-weight: 600; font-size: 1rem; margin: 0 0 6px; color: #111; }
+    .report-body .faq-item .a { font-family: var(--font-sans); font-size: .95rem; line-height: 1.55; color: #444; margin: 0; }
+    .report-body .notfor { font-family: var(--font-sans); font-size: .95rem; line-height: 1.55; color: #444; background: #f6f4ef; border-left: 3px solid #111; padding: 16px 18px; margin: 0; }
+
+    .report-cta a { color: #fff; text-decoration: none; font-family: var(--font-sans); font-weight: 600; font-size: 1rem; border-bottom: 1px solid rgba(255,255,255,.45); padding-bottom: 2px; }
+    .report-cta a:hover { border-bottom-color: #fff; }
+    .report-cta p { margin: 0 0 14px; }
+    .report-cta p:last-child { margin-bottom: 0; }
+    @media (max-width: 640px) { .svc-meta { grid-template-columns: 1fr; } }
+</style>
 </head>
+
 <body>
     <nav class="report-nav">
         <div class="container">
             <a href="../ua.html" class="back-link">← Портфоліо</a>
+            <a href="services.html" class="back-link">English ↗</a>
             <a href="https://t.me/Yaroslav797" target="_blank" class="back-link" style="color: var(--accent-brand);">Telegram ↗</a>
         </div>
     </nav>
@@ -74,60 +104,97 @@
         <header class="report-header">
             <span class="report-category">Послуги</span>
             <h1 class="report-title">Послуги: від аудиту до ведення Google Ads</h1>
-            <div class="ai-summary"><strong>Коротко:</strong> Коротко: чотири напрямки — аудит акаунта, трекінг GA4/GTM, ведення кампаній і автоматизація. Працюю з e-commerce та B2B lead generation, особисто, 5–10 акаунтів одночасно. Вартість залежить від обсягу акаунта й обговорюється після короткого брифу.</div>
+            <div class="ai-summary"><strong>Коротко:</strong> Чотири напрямки: аудит акаунта, трекінг GA4/GTM, ведення кампаній і автоматизація. Працюю з e-commerce та B2B lead generation особисто, 5–10 акаунтів одночасно. Вартість залежить від обсягу акаунта й обговорюється після короткого брифу.</div>
         </header>
 
         <div class="report-body">
 
-            <h2>Аудит Google Ads</h2>
-            <p>Акаунт працює, але ROAS або CPA не сходяться з економікою. Потрібно зрозуміти, де гроші витікають, перш ніж збільшувати бюджет.</p>
-            <p><strong>Що входить:</strong></p>
-            <ul><li>структура кампаній і логіка розподілу бюджету</li><li>семантика, типи відповідності, мінус-слова</li><li>ставки й стратегії призначення ставок</li><li>фіди, Merchant Center, Custom Labels</li><li>трекінг подій і якість даних у GA4</li><li>конкуренція кампаній між собою</li></ul>
-            <p><strong>Термін:</strong> 3–5 робочих днів</p>
-            <p><strong>Результат:</strong> Документ із проблемами за впливом, розрахунками та планом на 30 / 60 / 90 днів.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">01</span><h2>Аудит Google Ads</h2></div>
+                <p class="svc-lead">Акаунт працює, але ROAS або CPA не сходяться з економікою. Потрібно побачити, де витікають гроші, перш ніж збільшувати бюджет.</p>
+                <p class="svc-label">Що входить</p>
+                <ul class="svc-list"><li>структура кампаній і логіка розподілу бюджету</li><li>семантика, типи відповідності, мінус-слова</li><li>ставки й стратегії призначення ставок</li><li>фіди, Merchant Center, Custom Labels</li><li>трекінг подій і якість даних у GA4</li><li>конкуренція кампаній між собою</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Термін</dt><dd>3–5 робочих днів</dd></div>
+                    <div><dt>Результат</dt><dd>документ із проблемами за впливом на прибуток, розрахунками та планом на 30 / 60 / 90 днів</dd></div>
+                </dl>
+            </section>
 
-            <h2>Трекінг і аналітика</h2>
-            <p>Реклама працює, але незрозуміло, які кампанії приносять замовлення: події не налаштовані, конверсії дублюються, CRM і Google Ads живуть окремо.</p>
-            <p><strong>Що входить:</strong></p>
-            <ul><li>GA4 і GTM: події, мікро-конверсії, e-commerce tracking</li><li>офлайн-конверсії та зв’язка з CRM</li><li>перевірка якості даних: дублі, пропуски, self-referrals</li><li>дашборд у Looker Studio для власника бізнесу</li></ul>
-            <p><strong>Термін:</strong> 5–7 робочих днів</p>
-            <p><strong>Результат:</strong> Налаштований трекінг, перевірений на реальних замовленнях, і дашборд, який не треба збирати руками.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">02</span><h2>Трекінг і аналітика</h2></div>
+                <p class="svc-lead">Реклама працює, але незрозуміло, які кампанії приносять замовлення: події не налаштовані, конверсії дублюються, CRM і Google Ads живуть окремо.</p>
+                <p class="svc-label">Що входить</p>
+                <ul class="svc-list"><li>GA4 і GTM: події, мікро-конверсії, e-commerce tracking</li><li>офлайн-конверсії та зв’язка з CRM</li><li>перевірка якості даних: дублі, пропуски, self-referrals</li><li>дашборд у Looker Studio для власника бізнесу</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Термін</dt><dd>5–7 робочих днів</dd></div>
+                    <div><dt>Результат</dt><dd>трекінг, перевірений на реальних замовленнях, і дашборд, який не треба збирати руками</dd></div>
+                </dl>
+            </section>
 
-            <h2>Ведення кампаній</h2>
-            <p>Потрібен спеціаліст, який відповідає за результат, а не за звіт про кліки.</p>
-            <p><strong>Що входить:</strong></p>
-            <ul><li>Search, Shopping, Performance Max, DSA</li><li>пріоритизація товарів і ставок за маржею</li><li>тести й контроль канібалізації між кампаніями</li><li>щомісячна звітність бізнес-метриками: ROAS, CPA, виручка</li></ul>
-            <p><strong>Термін:</strong> місячний цикл, від 20 годин на місяць</p>
-            <p><strong>Результат:</strong> Керований акаунт і зрозуміла модель масштабування: що можна розширювати, а де зростання шкодить економіці.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">03</span><h2>Ведення кампаній</h2></div>
+                <p class="svc-lead">Потрібен спеціаліст, який відповідає за результат, а не за звіт про кліки.</p>
+                <p class="svc-label">Що входить</p>
+                <ul class="svc-list"><li>Search, Shopping, Performance Max, DSA</li><li>пріоритизація товарів і ставок за маржею</li><li>тести й контроль канібалізації між кампаніями</li><li>щомісячна звітність бізнес-метриками: ROAS, CPA, виручка</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Термін</dt><dd>місячний цикл, від 20 годин на місяць</dd></div>
+                    <div><dt>Результат</dt><dd>керований акаунт і зрозуміла модель масштабування: що можна розширювати, а де зростання шкодить економіці</dd></div>
+                </dl>
+            </section>
 
-            <h2>Автоматизація</h2>
-            <p>Рутина з’їдає час: звіти збираються руками, бюджет контролюється очима, частину даних неможливо дістати через API.</p>
-            <p><strong>Що входить:</strong></p>
-            <ul><li>Google Ads Scripts: звіти, контроль бюджету, алерти</li><li>Python + API: вивантаження, сверки, аналіз search terms</li><li>браузерна автоматизація там, де немає API</li><li>LLM-пайплайни: аудит GTM/GA4, підготовка звітів</li></ul>
-            <p><strong>Термін:</strong> залежить від задачі</p>
-            <p><strong>Результат:</strong> Рішення, яке працює без вас: алерти приходять самі, звіти збираються за розкладом.</p>
+            <section class="svc">
+                <div class="svc-head"><span class="svc-num">04</span><h2>Автоматизація</h2></div>
+                <p class="svc-lead">Рутина з’їдає час: звіти збираються руками, бюджет контролюється очима, частину даних неможливо дістати через API.</p>
+                <p class="svc-label">Що входить</p>
+                <ul class="svc-list"><li>Google Ads Scripts: звіти, контроль бюджету, алерти</li><li>Python + API: вивантаження, сверки, аналіз search terms</li><li>браузерна автоматизація там, де немає API</li><li>LLM-пайплайни: аудит GTM/GA4, підготовка звітів</li></ul>
+                <dl class="svc-meta">
+                    <div><dt>Термін</dt><dd>залежить від задачі</dd></div>
+                    <div><dt>Результат</dt><dd>рішення, яке працює без вас: алерти приходять самі, звіти збираються за розкладом</dd></div>
+                </dl>
+            </section>
 
-            <h2>Як проходить робота</h2>
-            <ol><li><strong>Бриф, 15 хвилин.</strong> Цілі, економіка, поточні метрики, що вже пробували.</li><li><strong>Доступ read-only.</strong> Акаунт Google Ads, GA4, Merchant Center — дивлюсь дані, нічого не змінюю.</li><li><strong>Діагностика.</strong> Структура, семантика, ставки, фіди, трекінг, конкуренція кампаній.</li><li><strong>План із пріоритетами.</strong> Що дає найбільший ефект за найменший час, з розрахунками.</li><li><strong>Впровадження і звіт.</strong> Роблю або передаю команді; далі — метрики в динаміці.</li></ol>
+            <h2 class="plain">Як проходить робота</h2>
+            <ol class="steps"><li><span class="n">01</span><span><strong>Бриф, 15 хвилин.</strong> Цілі, економіка, поточні метрики, що вже пробували.</span></li><li><span class="n">02</span><span><strong>Доступ read-only.</strong> Google Ads, GA4, Merchant Center — дивлюсь дані, нічого не змінюю.</span></li><li><span class="n">03</span><span><strong>Діагностика.</strong> Структура, семантика, ставки, фіди, трекінг, конкуренція кампаній.</span></li><li><span class="n">04</span><span><strong>План із пріоритетами.</strong> Що дає найбільший ефект за найменший час, з розрахунками.</span></li><li><span class="n">05</span><span><strong>Впровадження і звіт.</strong> Роблю або передаю команді; далі — метрики в динаміці.</span></li></ol>
 
-            <h2>З чим не працюю</h2>
-            <p>iGaming, нутра, арбітраж і «сірі» вертикалі — інша економіка й інші методи. Якщо потрібен саме такий досвід, я не найкращий вибір.</p>
+            <h2 class="plain">З чим не працюю</h2>
+            <p class="notfor">iGaming, нутра, арбітраж і «сірі» вертикалі — інша економіка й інші методи. Якщо потрібен саме такий досвід, я не найкращий вибір.</p>
 
-            <h2>Часті питання</h2>
+            <h2 class="plain">Часті питання</h2>
 
-            <p><strong>Скільки це коштує?</strong><br>Залежить від кількості кампаній, ринків і того, скільки доведеться робити руками. Після короткого брифу називаю фіксовану суму під конкретний обсяг — без «від» і доплат по ходу.</p>
+            <div class="faq-item">
+                <p class="q">Скільки це коштує?</p>
+                <p class="a">Залежить від кількості кампаній, ринків і того, скільки доведеться робити руками. Після короткого брифу називаю фіксовану суму під конкретний обсяг.</p>
+            </div>
 
-            <p><strong>Скільки триває аудит?</strong><br>Три-п’ять робочих днів з моменту, коли є доступи. Якщо акаунтів кілька або є кілька ринків — довше, термін узгоджуємо до старту.</p>
+            <div class="faq-item">
+                <p class="q">Скільки триває аудит?</p>
+                <p class="a">Три-п’ять робочих днів з моменту, коли є доступи. Кілька акаунтів або ринків — довше, термін узгоджуємо до старту.</p>
+            </div>
 
-            <p><strong>Що я отримаю на виході?</strong><br>Документ: перелік проблем за впливом на прибуток, розрахунки, і план дій на 30 / 60 / 90 днів. Без «загальних рекомендацій» — кожен пункт з цифрами й пріоритетом.</p>
+            <div class="faq-item">
+                <p class="q">Що я отримаю на виході?</p>
+                <p class="a">Документ: проблеми за впливом на прибуток, розрахунки й план на 30 / 60 / 90 днів. Кожен пункт із цифрами й пріоритетом.</p>
+            </div>
 
-            <p><strong>Чи потрібен доступ до рекламного акаунта?</strong><br>Для аудиту достатньо read-only. Для ведення — доступ із правом редагування, але акаунт лишається вашим: ви бачите всі зміни в історії.</p>
+            <div class="faq-item">
+                <p class="q">Чи потрібен доступ до акаунта?</p>
+                <p class="a">Для аудиту достатньо read-only. Для ведення — доступ із правом редагування; акаунт лишається вашим, усі зміни видно в історії.</p>
+            </div>
 
-            <p><strong>З якими нішами ви працюєте?</strong><br>E-commerce (Shopping, PMax, Merchant Center), B2B lead generation і локальні сервіси. За iGaming, нутру й арбітраж не беруся — це інша економіка.</p>
+            <div class="faq-item">
+                <p class="q">З якими нішами працюєте?</p>
+                <p class="a">E-commerce (Shopping, PMax, Merchant Center), B2B lead generation і локальні сервіси. iGaming, нутру й арбітраж не беру.</p>
+            </div>
 
-            <p><strong>Хто фактично робить роботу?</strong><br>Я особисто. Веду 5–10 акаунтів одночасно, без передачі джунам і посередників.</p>
+            <div class="faq-item">
+                <p class="q">Хто фактично робить роботу?</p>
+                <p class="a">Я особисто. Веду 5–10 акаунтів одночасно, без передачі джунам і посередників.</p>
+            </div>
 
-            <p><strong>Як почати?</strong><br>Написати в Telegram або залишити контакти в калькуляторі на портфоліо — відповім протягом 24 годин.</p>
+            <div class="faq-item">
+                <p class="q">Як почати?</p>
+                <p class="a">Написати в Telegram або залишити контакти в калькуляторі на портфоліо — відповім протягом 24 годин.</p>
+            </div>
 
         </div>
 
@@ -142,7 +209,7 @@
  "@context": "https://schema.org",
  "@type": "Service",
  "name": "Послуги: від аудиту до ведення Google Ads",
- "serviceType": "Google Ads management, audit, tracking and automation",
+ "serviceType": "Google Ads audit, management, tracking and automation",
  "description": "Аудит Google Ads, налаштування трекінгу GA4/GTM, ведення кампаній і автоматизація звітності. E-commerce та B2B lead generation, робота особисто, без передачі джунам.",
  "provider": {
   "@type": "Person",
@@ -167,19 +234,19 @@
  "inLanguage": "uk"
 }
 </script>
-
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "inLanguage": "uk",
+ "url": "https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html",
  "mainEntity": [
   {
    "@type": "Question",
    "name": "Скільки це коштує?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Залежить від кількості кампаній, ринків і того, скільки доведеться робити руками. Після короткого брифу називаю фіксовану суму під конкретний обсяг — без «від» і доплат по ходу."
+    "text": "Залежить від кількості кампаній, ринків і того, скільки доведеться робити руками. Після короткого брифу називаю фіксовану суму під конкретний обсяг."
    }
   },
   {
@@ -187,7 +254,7 @@
    "name": "Скільки триває аудит?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Три-п’ять робочих днів з моменту, коли є доступи. Якщо акаунтів кілька або є кілька ринків — довше, термін узгоджуємо до старту."
+    "text": "Три-п’ять робочих днів з моменту, коли є доступи. Кілька акаунтів або ринків — довше, термін узгоджуємо до старту."
    }
   },
   {
@@ -195,23 +262,23 @@
    "name": "Що я отримаю на виході?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Документ: перелік проблем за впливом на прибуток, розрахунки, і план дій на 30 / 60 / 90 днів. Без «загальних рекомендацій» — кожен пункт з цифрами й пріоритетом."
+    "text": "Документ: проблеми за впливом на прибуток, розрахунки й план на 30 / 60 / 90 днів. Кожен пункт із цифрами й пріоритетом."
    }
   },
   {
    "@type": "Question",
-   "name": "Чи потрібен доступ до рекламного акаунта?",
+   "name": "Чи потрібен доступ до акаунта?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Для аудиту достатньо read-only. Для ведення — доступ із правом редагування, але акаунт лишається вашим: ви бачите всі зміни в історії."
+    "text": "Для аудиту достатньо read-only. Для ведення — доступ із правом редагування; акаунт лишається вашим, усі зміни видно в історії."
    }
   },
   {
    "@type": "Question",
-   "name": "З якими нішами ви працюєте?",
+   "name": "З якими нішами працюєте?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "E-commerce (Shopping, PMax, Merchant Center), B2B lead generation і локальні сервіси. За iGaming, нутру й арбітраж не беруся — це інша економіка."
+    "text": "E-commerce (Shopping, PMax, Merchant Center), B2B lead generation і локальні сервіси. iGaming, нутру й арбітраж не беру."
    }
   },
   {
@@ -230,11 +297,9 @@
     "text": "Написати в Telegram або залишити контакти в калькуляторі на портфоліо — відповім протягом 24 годин."
    }
   }
- ],
- "url": "https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html"
+ ]
 }
 </script>
-
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -255,6 +320,5 @@
  ]
 }
 </script>
-
 </body>
 </html>

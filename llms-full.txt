@@ -3,7 +3,7 @@
 > Сводный файл для AI-агентов и поисковых систем: полные тексты страниц портфолио,
 > без навигации и скриптов. Краткая версия — llms.txt. Источник — https://yaroslav775-eng.github.io/portfolio/
 
-Обновлено: 2026-11-30. Страниц в файле: 17.
+Обновлено: 2026-12-01. Страниц в файле: 17.
 
 ## Как цитировать
 
@@ -1049,11 +1049,12 @@ Relevance володіє даними від 300+ клієнтів. Жоден �
 - URL: https://yaroslav775-eng.github.io/portfolio/solutions/ua-services.html
 - Язык: uk
 
+01 
 ## Аудит Google Ads
 
-Акаунт працює, але ROAS або CPA не сходяться з економікою. Потрібно зрозуміти, де гроші витікають, перш ніж збільшувати бюджет.
+Акаунт працює, але ROAS або CPA не сходяться з економікою. Потрібно побачити, де витікають гроші, перш ніж збільшувати бюджет.
 
-Що входить: 
+Що входить
 
 - структура кампаній і логіка розподілу бюджету
 - семантика, типи відповідності, мінус-слова
@@ -1061,59 +1062,62 @@ Relevance володіє даними від 300+ клієнтів. Жоден �
 - фіди, Merchant Center, Custom Labels
 - трекінг подій і якість даних у GA4
 - конкуренція кампаній між собою 
-Термін: 3–5 робочих днів
 
-Результат: Документ із проблемами за впливом, розрахунками та планом на 30 / 60 / 90 днів.
+Термін 3–5 робочих днів 
+Результат документ із проблемами за впливом на прибуток, розрахунками та планом на 30 / 60 / 90 днів 
 
+02 
 ## Трекінг і аналітика
 
 Реклама працює, але незрозуміло, які кампанії приносять замовлення: події не налаштовані, конверсії дублюються, CRM і Google Ads живуть окремо.
 
-Що входить: 
+Що входить
 
 - GA4 і GTM: події, мікро-конверсії, e-commerce tracking
 - офлайн-конверсії та зв’язка з CRM
 - перевірка якості даних: дублі, пропуски, self-referrals
 - дашборд у Looker Studio для власника бізнесу 
-Термін: 5–7 робочих днів
 
-Результат: Налаштований трекінг, перевірений на реальних замовленнях, і дашборд, який не треба збирати руками.
+Термін 5–7 робочих днів 
+Результат трекінг, перевірений на реальних замовленнях, і дашборд, який не треба збирати руками 
 
+03 
 ## Ведення кампаній
 
 Потрібен спеціаліст, який відповідає за результат, а не за звіт про кліки.
 
-Що входить: 
+Що входить
 
 - Search, Shopping, Performance Max, DSA
 - пріоритизація товарів і ставок за маржею
 - тести й контроль канібалізації між кампаніями
 - щомісячна звітність бізнес-метриками: ROAS, CPA, виручка 
-Термін: місячний цикл, від 20 годин на місяць
 
-Результат: Керований акаунт і зрозуміла модель масштабування: що можна розширювати, а де зростання шкодить економіці.
+Термін місячний цикл, від 20 годин на місяць 
+Результат керований акаунт і зрозуміла модель масштабування: що можна розширювати, а де зростання шкодить економіці 
 
+04 
 ## Автоматизація
 
 Рутина з’їдає час: звіти збираються руками, бюджет контролюється очима, частину даних неможливо дістати через API.
 
-Що входить: 
+Що входить
 
 - Google Ads Scripts: звіти, контроль бюджету, алерти
 - Python + API: вивантаження, сверки, аналіз search terms
 - браузерна автоматизація там, де немає API
 - LLM-пайплайни: аудит GTM/GA4, підготовка звітів 
-Термін: залежить від задачі
 
-Результат: Рішення, яке працює без вас: алерти приходять самі, звіти збираються за розкладом.
+Термін залежить від задачі 
+Результат рішення, яке працює без вас: алерти приходять самі, звіти збираються за розкладом 
 
 ## Як проходить робота
 
-- Бриф, 15 хвилин. Цілі, економіка, поточні метрики, що вже пробували.
-- Доступ read-only. Акаунт Google Ads, GA4, Merchant Center — дивлюсь дані, нічого не змінюю.
-- Діагностика. Структура, семантика, ставки, фіди, трекінг, конкуренція кампаній.
-- План із пріоритетами. Що дає найбільший ефект за найменший час, з розрахунками.
-- Впровадження і звіт. Роблю або передаю команді; далі — метрики в динаміці. 
+- 01Бриф, 15 хвилин. Цілі, економіка, поточні метрики, що вже пробували.
+- 02Доступ read-only. Google Ads, GA4, Merchant Center — дивлюсь дані, нічого не змінюю.
+- 03Діагностика. Структура, семантика, ставки, фіди, трекінг, конкуренція кампаній.
+- 04План із пріоритетами. Що дає найбільший ефект за найменший час, з розрахунками.
+- 05Впровадження і звіт. Роблю або передаю команді; далі — метрики в динаміці. 
 
 ## З чим не працюю
 
@@ -1121,25 +1125,32 @@ iGaming, нутра, арбітраж і «сірі» вертикалі — і�
 
 ## Часті питання
 
-Скільки це коштує? 
-Залежить від кількості кампаній, ринків і того, скільки доведеться робити руками. Після короткого брифу називаю фіксовану суму під конкретний обсяг — без «від» і доплат по ходу.
+Скільки це коштує?
 
-Скільки триває аудит? 
-Три-п’ять робочих днів з моменту, коли є доступи. Якщо акаунтів кілька або є кілька ринків — довше, термін узгоджуємо до старту.
+Залежить від кількості кампаній, ринків і того, скільки доведеться робити руками. Після короткого брифу називаю фіксовану суму під конкретний обсяг.
 
-Що я отримаю на виході? 
-Документ: перелік проблем за впливом на прибуток, розрахунки, і план дій на 30 / 60 / 90 днів. Без «загальних рекомендацій» — кожен пункт з цифрами й пріоритетом.
+Скільки триває аудит?
 
-Чи потрібен доступ до рекламного акаунта? 
-Для аудиту достатньо read-only. Для ведення — доступ із правом редагування, але акаунт лишається вашим: ви бачите всі зміни в історії.
+Три-п’ять робочих днів з моменту, коли є доступи. Кілька акаунтів або ринків — довше, термін узгоджуємо до старту.
 
-З якими нішами ви працюєте? 
-E-commerce (Shopping, PMax, Merchant Center), B2B lead generation і локальні сервіси. За iGaming, нутру й арбітраж не беруся — це інша економіка.
+Що я отримаю на виході?
 
-Хто фактично робить роботу? 
+Документ: проблеми за впливом на прибуток, розрахунки й план на 30 / 60 / 90 днів. Кожен пункт із цифрами й пріоритетом.
+
+Чи потрібен доступ до акаунта?
+
+Для аудиту достатньо read-only. Для ведення — доступ із правом редагування; акаунт лишається вашим, усі зміни видно в історії.
+
+З якими нішами працюєте?
+
+E-commerce (Shopping, PMax, Merchant Center), B2B lead generation і локальні сервіси. iGaming, нутру й арбітраж не беру.
+
+Хто фактично робить роботу?
+
 Я особисто. Веду 5–10 акаунтів одночасно, без передачі джунам і посередників.
 
-Як почати? 
+Як почати?
+
 Написати в Telegram або залишити контакти в калькуляторі на портфоліо — відповім протягом 24 годин.
 
 Написати в Telegram ↗ 
@@ -1420,11 +1431,12 @@ Consult with the Author →
 - URL: https://yaroslav775-eng.github.io/portfolio/solutions/services.html
 - Язык: en
 
+01 
 ## Google Ads audit
 
-The account is running but ROAS or CPA does not match the unit economics. You need to see where money leaks before increasing budget.
+The account runs but ROAS or CPA does not match the unit economics. You need to see where money leaks before increasing budget.
 
-What is included: 
+What is included
 
 - campaign structure and budget allocation logic
 - keywords, match types, negative keywords
@@ -1432,59 +1444,62 @@ What is included:
 - feeds, Merchant Center, Custom Labels
 - event tracking and GA4 data quality
 - cannibalization between campaigns 
-Timeline: 3–5 business days
 
-Deliverable: A document with issues ranked by impact, calculations, and a 30 / 60 / 90 day plan.
+Timeline 3–5 business days 
+Deliverable a document with issues ranked by profit impact, calculations, and a 30 / 60 / 90 day plan 
 
+02 
 ## Tracking and analytics
 
 Ads run, but it is unclear which campaigns bring orders: events are missing, conversions are duplicated, CRM and Google Ads live apart.
 
-What is included: 
+What is included
 
 - GA4 and GTM: events, micro-conversions, e-commerce tracking
 - offline conversions and CRM feedback loop
 - data quality checks: duplicates, gaps, self-referrals
 - Looker Studio dashboard for the business owner 
-Timeline: 5–7 business days
 
-Deliverable: Tracking verified against real orders, plus a dashboard that does not have to be assembled by hand.
+Timeline 5–7 business days 
+Deliverable tracking verified against real orders, plus a dashboard that does not have to be assembled by hand 
 
+03 
 ## Campaign management
 
 You need someone accountable for the result, not for a click report.
 
-What is included: 
+What is included
 
 - Search, Shopping, Performance Max, DSA
 - product and bid prioritization by margin
 - tests and cannibalization control between campaigns
 - monthly reporting in business metrics: ROAS, CPA, revenue 
-Timeline: monthly cycle, from 20 hours per month
 
-Deliverable: A managed account and a clear scaling model: what can be expanded and where growth hurts economics.
+Timeline monthly cycle, from 20 hours per month 
+Deliverable a managed account and a clear scaling model: what can be expanded and where growth hurts economics 
 
+04 
 ## Automation
 
 Routine eats time: reports are built by hand, budget is watched manually, some data cannot be pulled through the API.
 
-What is included: 
+What is included
 
 - Google Ads Scripts: reports, budget control, alerts
 - Python + API: exports, reconciliations, search term analysis
 - browser automation where no API exists
 - LLM pipelines: GTM/GA4 audit, report drafting 
-Timeline: depends on the task
 
-Deliverable: A solution that runs without you: alerts arrive on their own, reports build on schedule.
+Timeline depends on the task 
+Deliverable a solution that runs without you: alerts arrive on their own, reports build on schedule 
 
 ## How the work goes
 
-- Brief, 15 minutes. Goals, unit economics, current metrics, what has already been tried.
-- Read-only access. Google Ads, GA4, Merchant Center — I look at data and change nothing.
-- Diagnostics. Structure, keywords, bids, feeds, tracking, campaign cannibalization.
-- Prioritized plan. What gives the biggest effect for the least time, with calculations.
-- Implementation and report. I do it or hand over to your team; then metrics over time. 
+- 01Brief, 15 minutes. Goals, unit economics, current metrics, what has already been tried.
+- 02Read-only access. Google Ads, GA4, Merchant Center — I look at data and change nothing.
+- 03Diagnostics. Structure, keywords, bids, feeds, tracking, campaign cannibalization.
+- 04Prioritized plan. What gives the biggest effect for the least time, with calculations.
+- 05Implementation and report. I do it or hand over to your team; then metrics over time. 
 
 ## What I do not take
 
@@ -1492,25 +1507,32 @@ iGaming, nutra, arbitrage and grey verticals — different economics and differe
 
 ## Frequently asked
 
-How much does it cost? 
-It depends on the number of campaigns, markets and how much has to be done manually. After a short brief I quote a fixed price for the scope — no "starting from" and no surprise add-ons.
+How much does it cost?
 
-How long does an audit take? 
+It depends on the number of campaigns, markets and how much has to be done manually. After a short brief I quote a fixed price for the scope.
+
+How long does an audit take?
+
 Three to five business days once access is in place. Multiple accounts or markets take longer; we agree on the timeline before the start.
 
-What exactly do I get? 
-A document: issues ranked by profit impact, calculations, and a 30 / 60 / 90 day action plan. No generic advice — every item comes with numbers and a priority.
+What exactly do I get?
 
-Do you need access to my ad account? 
-For an audit, read-only access is enough. For management, edit access is needed — but the account stays yours and you see every change in the history.
+A document: issues ranked by profit impact, calculations, and a 30 / 60 / 90 day action plan. Every item comes with numbers and a priority.
 
-Which niches do you work with? 
-E-commerce (Shopping, PMax, Merchant Center), B2B lead generation and local services. I do not take iGaming, nutra or arbitrage — different economics.
+Do you need access to my ad account?
 
-Who actually does the work? 
+For an audit, read-only access is enough. For management, edit access is needed; the account stays yours and every change is visible in the history.
+
+Which niches do you work with?
+
+E-commerce (Shopping, PMax, Merchant Center), B2B lead generation and local services. I do not take iGaming, nutra or arbitrage.
+
+Who actually does the work?
+
 I do. I run 5–10 accounts at a time, with no handover to juniors or subcontractors.
 
-How do we start? 
+How do we start?
+
 Message me on Telegram or leave your contact in the calculator on the portfolio — I reply within 24 hours.
 
 Message on Telegram ↗ 
