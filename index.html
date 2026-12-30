@@ -1418,6 +1418,7 @@
                     </div>
                     <p style="font-family: var(--font-sans); font-size: 0.78rem; color: var(--text-muted); margin-top: 8px;">No spam. Just practical numbers.</p>
 
+                    <p id="briefSubmitStatus" role="status" aria-live="polite" style="font-family: var(--font-sans); font-size: 0.9rem; margin-top: 8px;"></p>
                     <div id="step3Results" style="display:none; margin-top:18px;">
                     <h3 style="font-family: var(--font-serif); font-size: 1.35rem; margin-bottom: 16px; text-align: center;">E-commerce Forecast</h3>
                     
@@ -1529,8 +1530,16 @@
         // Multi-Step Editorial Quiz Logic
         let calcModel = 'ecommerce';
         let currentQuizStep = 1;
+        let briefSubmitting = false;
+        let briefSent = false;
 
         function startQuiz() {
+            if (briefSubmitting) return;
+            briefSent = false;
+            document.getElementById('briefSubmitStatus').textContent = '';
+            const submitBtn = document.getElementById('magicSubmitBtn');
+            submitBtn.disabled = false;
+            submitBtn.innerText = 'Show My Plan →';
             document.getElementById('quizModal').classList.add('active');
             document.body.style.overflow = 'hidden';
             
@@ -1552,6 +1561,7 @@
         }
 
         function closeQuiz() {
+            if (briefSubmitting) return;
             document.getElementById('quizModal').classList.remove('active');
             document.body.style.overflow = '';
             // Reset to step 1 for next open
@@ -1733,7 +1743,8 @@
             return location.hostname.indexOf('github.io') !== -1 ? '' : '/api/assistant';
         }
 
-        function submitEditorialQuiz() {
+        async function submitEditorialQuiz() {
+            if (briefSubmitting || briefSent) return;
             const btn = document.getElementById('magicSubmitBtn');
             const name = document.getElementById('calcName').value.trim();
             const contact = document.getElementById('calcContact').value.trim();
@@ -1818,27 +1829,50 @@
                 'Budget for Target (Allowable CPA): ' + (targetOrders > 0 ? fmt(budgetByAllowableCpa) : 'n/a')
             ].join('\n');
 
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                body: JSON.stringify({
-                    access_key: '024929c9-3c2f-471f-8ec3-bd5cbaf34070',
-                    subject: 'Financial Impact Audit 🎯 ' + name + ' — ' + niche,
-                    from_name: 'Financial Impact Model',
-                    message: message
-                })
-            }).catch(e => console.warn('Form submission error', e));
-            
-            gta('submit_brief_success', {
-                'event_category': 'lead',
-                'model': calcModel,
-                'niche': niche
-            });
-
             const summary = `Forecast: ${fmt(orders)} orders, ROAS ${roas.toFixed(2)}x. ` +
                 `Break-even ROAS ${breakEvenRoas.toFixed(2)}x. ` +
                 `Focus first on ${roas < breakEvenRoas ? 'improving CR / lowering CPC' : 'careful scaling with control'}.`;
             document.getElementById('assistantRecommendation').innerText = summary;
+
+            // Count only a confirmed Web3Forms acceptance as a successful lead.
+            const status = document.getElementById('briefSubmitStatus');
+            briefSubmitting = true;
+            btn.innerText = 'Sending your request…';
+            status.textContent = 'Sending your request…';
+            const model = calcModel;
+            const track = (event, category) => {
+                try { gta(event, { event_category: category, model }); } catch (_) { /* Tracking must not affect delivery. */ }
+            };
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 20000);
+            track('submit_brief_attempt', 'engagement');
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    signal: controller.signal,
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({
+                        access_key: '024929c9-3c2f-471f-8ec3-bd5cbaf34070',
+                        subject: 'Financial Impact Audit 🎯 ' + name + ' — ' + niche,
+                        from_name: 'Financial Impact Model',
+                        message: message
+                    })
+                });
+                const result = await response.json();
+                if (!response.ok || result?.success !== true) throw new Error('Submission not confirmed');
+                briefSent = true;
+                status.textContent = 'Request sent successfully.';
+                btn.innerText = 'Request sent ✓';
+                track('submit_brief_success', 'lead');
+            } catch (_) {
+                status.textContent = 'We could not confirm receipt of your request. Your forecast is still available. Please try again or contact me on Telegram.';
+                btn.innerText = 'Retry sending →';
+                track('submit_brief_error', 'engagement');
+            } finally {
+                clearTimeout(timeout);
+                briefSubmitting = false;
+                btn.disabled = briefSent;
+            }
         }
 
         async function askGptAssistant(calc) {
